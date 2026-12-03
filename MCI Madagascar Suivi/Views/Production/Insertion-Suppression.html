@@ -1,0 +1,2559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Boxicons -->
+	<link rel='stylesheet' href='../../boxicons/specimen_files/css/boxicons.min.css' >
+    <link rel="stylesheet" href="../../Include/css2.css">
+	<!-- My CSS -->
+	<link rel="stylesheet" href="../../Include/style.css">
+	
+
+	<title>MCI Care | Mada</title>
+</head>
+<body>
+
+
+	<!-- SIDEBAR -->
+	<section id="sidebar">
+		
+
+<a href="#" class="brand">
+    <img
+        src="../../img/logo.png"
+        class="brand-logo"
+        alt="Logo MCI Care"
+    >
+
+    <div class="brand-collaboration">
+        <img
+            src="../../img/Esprit d’équipe et collaboration.png"
+            alt="Esprit d’équipe et collaboration"
+            class="collaboration-img"
+        >
+    </div>
+</a>
+<style>
+	
+/* ========================================
+   IDENTITE VISUELLE - SIDEBAR MCI CARE
+======================================== */
+
+#sidebar .brand {
+    width: 98%;
+
+    height: 115px;
+    min-height: 115px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+border-radius: 14px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f0f7ff 100%
+    );
+
+    border-bottom: 1px solid rgba(60, 145, 230, 0.15);
+}
+
+/* Logo à gauche */
+#sidebar .brand .brand-logo {
+    display: block;
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+/* Espace de collaboration à droite */
+#sidebar .brand .brand-collaboration {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 91px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 5px;
+
+    background: linear-gradient(
+        145deg,
+        #e8f3ff,
+        #ffffff 55%,
+        #d9ecff
+    );
+
+    border: 1px solid rgba(60, 145, 230, 0.25);
+
+    box-shadow:
+        0 4px 12px rgba(35, 94, 160, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    transition: all 0.3s ease;
+}
+
+/* Image : utilise tout l'espace disponible */
+#sidebar .brand .collaboration-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+
+    margin: 0;
+    border-radius: 9px;
+
+    transition: transform 0.35s ease;
+}
+
+/* Effet au survol */
+#sidebar .brand:hover .brand-logo {
+    transform: scale(1.06);
+}
+
+#sidebar .brand:hover .brand-collaboration {
+    border-color: #3c91e6;
+
+    box-shadow:
+        0 6px 18px rgba(60, 145, 230, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+#sidebar .brand:hover .collaboration-img {
+    transform: scale(1.04);
+}
+
+/* Sidebar réduite */
+#sidebar.hide .brand {
+    width: 60px;
+    min-height: 70px;
+    height: 70px;
+    /* padding: 8px 5px; */
+    justify-content: center;
+}
+
+#sidebar.hide .brand .brand-logo {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+}
+
+#sidebar.hide .brand .brand-collaboration {
+    display: none;
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    #sidebar .brand *,
+    #sidebar .brand *::before,
+    #sidebar .brand *::after {
+        transition: none !important;
+    }
+}
+
+</style>
+
+		<ul class="side-menu top">
+			
+			
+<li class="sla-menu active">
+    <a href="#" class="sla-toggle">
+        <i class="bx bx-briefcase"></i>
+        <span class="text">Espace de Travail</span>
+        <!-- <i class="bx bx-chevron-down sla-arrow"></i> -->
+    </a>
+
+    <ul class="sla-options">
+        <li >
+            <a href="Production_carte.html" data-value="reception" title="Création Carte" style="color: black;">
+                <i class="bx bx-credit-card"></i>
+                <span>Création carte</span>
+            </a>
+        </li>
+        <li class="active">
+            <a href="#" data-value="medecin-conseil" title="Insertion/Suppression Client" >
+                <i class="bx bx-plus-circle"></i>
+                <span>Insertion/Suppression Client</span>
+            </a>
+        </li>
+        <!-- <li>
+            <a href="#" data-value="charge-sinistre" title="Communiquer" style="color: black;">
+                <i class="bx bx-envelope"></i>
+                <span>Communiquer</span>
+            </a>
+        </li> -->
+        <li>
+            <a href="Renouvellement-resiliation.html" data-value="sinistre" title="Renouvellement/Résiliation Contrat" style="color: black;">
+                <i class="bx bx-file"></i>
+                <span>Renouvellement/Résiliation Contrat</span>
+            </a>
+        </li>
+        <li>
+            <a href="Autre.html" data-value="prod" title="Autres Tâche(s)"style="color: black;">
+                <i class="bx bx-grid"></i>
+                <span>Autres</span>
+            </a>
+        </li>
+      
+    </ul>
+</li>
+
+
+<style>
+	
+/* ===== MENU SLA ===== */
+#sidebar .sla-menu {
+    position: relative;
+}
+
+/* Élément principal */
+/* #sidebar .sla-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+} */
+
+#sidebar .sla-toggle .text {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+#sidebar .sla-arrow {
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+/* Rotation de la flèche */
+#sidebar .sla-menu.open .sla-arrow {
+    transform: rotate(180deg);
+}
+
+/* Liste déroulante */
+#sidebar .sla-options {
+    display: none;
+    list-style: none;
+    margin: 8px 10px 10px 42px;
+    padding: 6px;
+    background: var(--light);
+    border: 1px solid rgba(128, 128, 128, 0.16);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Ouverture du menu */
+#sidebar .sla-menu.open .sla-options {
+    display: block;
+}
+
+/* Options */
+#sidebar .sla-options li {
+    margin: 2px 0;
+}
+
+#sidebar .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--dark);
+    font-family: var(--lato);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+        
+}
+
+/* Icônes des options */
+#sidebar .sla-options li a i {
+    font-size: 17px;
+    min-width: 18px;
+    color: #64748b;
+    transition: color 0.2s ease;
+}
+
+/* Survol */
+#sidebar .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+    transform: translateX(3px);
+}
+
+#sidebar .sla-options li a:hover i {
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+#sidebar .sla-options li a.active i {
+    color: #2563eb;
+}
+
+/* Animation */
+@keyframes slaFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sidebar réduite */
+#sidebar.hide .sla-menu {
+    position: relative;
+}
+
+/* Icône SLA cliquable */
+#sidebar.hide .sla-menu > .sla-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Masquer uniquement le texte du menu */
+#sidebar.hide .sla-menu > .sla-toggle .text,
+#sidebar.hide .sla-menu > .sla-toggle .sla-arrow {
+    display: none;
+}
+
+/* Icône principale */
+#sidebar.hide .sla-menu > .sla-toggle > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    min-width: 24px;
+}
+
+/* Panneau flottant fermé par défaut */
+#sidebar.hide .sla-menu > .sla-options {
+    display: none;
+    position: fixed;
+
+    /* Position calculée par JavaScript */
+    top: 100px;
+    left: 85px;
+
+    width: 355px;
+    max-width: calc(100vw - 100px);
+    max-height: calc(100vh - 30px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+
+    background: var(--light, #ffffff);
+    border: 1px solid rgba(128, 128, 128, 0.18);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+
+    z-index: 99999;
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Affichage lorsque l'on clique sur l'icône */
+#sidebar.hide .sla-menu.open > .sla-options {
+    display: block;
+}
+
+/* Options lisibles */
+#sidebar.hide .sla-options li {
+    display: block;
+    margin: 2px 0;
+}
+
+#sidebar.hide .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    color: var(--dark, #263445);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Icônes des options toujours visibles */
+#sidebar.hide .sla-options li a i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 20px;
+    font-size: 18px;
+}
+
+/* Texte des options */
+#sidebar.hide .sla-options li a span {
+    display: inline;
+    white-space: normal;
+}
+
+/* Hover */
+#sidebar.hide .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar.hide .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+</style>
+<script>
+	
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const sidebar = document.querySelector("#sidebar");
+    const slaMenu = sidebar?.querySelector(".sla-menu");
+    const slaToggle = slaMenu?.querySelector(".sla-toggle");
+    const slaOptions = slaMenu?.querySelector(".sla-options");
+
+    if (!sidebar || !slaMenu || !slaToggle || !slaOptions) return;
+
+    slaToggle.setAttribute("role", "button");
+    slaToggle.setAttribute("tabindex", "0");
+    slaToggle.setAttribute("aria-expanded", "false");
+
+    // Positionner le panneau selon la position réelle de l'icône
+    function positionSlaOptions() {
+        if (!sidebar.classList.contains("hide")) return;
+        if (!slaMenu.classList.contains("open")) return;
+
+        const iconRect = slaToggle.getBoundingClientRect();
+        const panelWidth = slaOptions.offsetWidth;
+        const panelHeight = slaOptions.offsetHeight;
+
+        const gap = 10;
+        const margin = 12;
+
+        // À droite de la sidebar
+        let left = sidebar.getBoundingClientRect().right + gap;
+
+        // Empêcher le panneau de dépasser à droite
+        if (left + panelWidth > window.innerWidth - margin) {
+            left = window.innerWidth - panelWidth - margin;
+        }
+
+        // Aligner le haut du panneau avec l'icône
+        let top = iconRect.top;
+
+        // Garder le panneau entièrement visible verticalement
+        if (top + panelHeight > window.innerHeight - margin) {
+            top = window.innerHeight - panelHeight - margin;
+        }
+
+        top = Math.max(margin, top);
+
+        slaOptions.style.left = `${Math.max(margin, left)}px`;
+        slaOptions.style.top = `${top}px`;
+    }
+
+    function closeSlaMenu() {
+        slaMenu.classList.remove("open");
+        slaToggle.setAttribute("aria-expanded", "false");
+    }
+
+    function toggleSlaMenu() {
+        const isOpening = !slaMenu.classList.contains("open");
+
+        // Fermer les autres menus SLA éventuels
+        document.querySelectorAll("#sidebar .sla-menu.open")
+            .forEach(function (menu) {
+                menu.classList.remove("open");
+                menu.querySelector(".sla-toggle")
+                    ?.setAttribute("aria-expanded", "false");
+            });
+
+        if (isOpening) {
+            slaMenu.classList.add("open");
+            slaToggle.setAttribute("aria-expanded", "true");
+
+            // Mesurer le panneau une fois affiché
+            requestAnimationFrame(positionSlaOptions);
+        }
+    }
+
+    // Clic sur l'icône SLA
+    slaToggle.addEventListener("click", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleSlaMenu();
+    });
+
+    // Accessibilité clavier
+    slaToggle.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            toggleSlaMenu();
+        }
+
+        if (event.key === "Escape") {
+            closeSlaMenu();
+        }
+    });
+
+    // Sélection d'un service
+   
+slaOptions.querySelectorAll("a[data-value]")
+    .forEach(function (option) {
+
+        option.addEventListener("click", function (event) {
+
+            const href = this.getAttribute("href");
+
+            // Si le lien mène vers une vraie page,
+            // laisser le navigateur effectuer la navigation.
+            if (href && href !== "#") {
+                return;
+            }
+
+            // Pour les options sans navigation
+            event.preventDefault();
+            event.stopPropagation();
+
+            slaOptions.querySelectorAll("a[data-value]")
+                .forEach(function (item) {
+                    item.classList.remove("active");
+                });
+
+            this.classList.add("active");
+
+            const selectedValue = this.dataset.value;
+
+            console.log("Option sélectionnée :", selectedValue);
+
+            closeSlaMenu();
+        });
+    });
+
+    // Fermer en cliquant en dehors
+    document.addEventListener("click", function (event) {
+        if (!slaMenu.contains(event.target)) {
+            closeSlaMenu();
+        }
+    });
+
+    // Repositionner si la fenêtre change de taille
+    window.addEventListener("resize", positionSlaOptions);
+
+    // Repositionner pendant le défilement
+    window.addEventListener("scroll", positionSlaOptions, true);
+
+    // Fermer le panneau lorsque la sidebar est rouverte
+    const observer = new MutationObserver(function () {
+        if (!sidebar.classList.contains("hide")) {
+            closeSlaMenu();
+        } else if (slaMenu.classList.contains("open")) {
+            requestAnimationFrame(positionSlaOptions);
+        }
+    });
+
+    observer.observe(sidebar, {
+        attributes: true,
+        attributeFilter: ["class"]
+    });
+});
+
+
+</script>
+			<li>
+				<a href="#">
+				<i class="bx bx-folder"></i>
+					<span class="text">Dossier à Problème</span>
+				</a>
+			</li>
+
+            <li>
+				<a href="#">
+				<i class="bx bx-trending-up"></i>
+					<span class="text">Mon SLA</span>
+				</a>
+			</li>
+			<li>
+				<a href="#">
+					<i class="bx bx-history"></i>
+					<span class="text">Historiques</span>
+				</a>
+			</li>
+			<!-- <li>
+				<a href="#">
+					<i class='bx bxs-group' ></i>
+					<span class="text">Team</span>
+				</a>
+			</li> -->
+		</ul>
+		
+	</section>
+	<!-- SIDEBAR -->
+
+
+
+	<!-- CONTENT -->
+	<section id="content">
+		<!-- NAVBAR -->
+		<nav>
+			<i class="bx bx-menu"></i>
+			
+			<a href="#" class="nav-link"><h3>Production</h3></a>
+			<form action="#">
+				<div class="form-input">
+					<!-- <input type="search" placeholder="Search...">
+					<button type="submit" class="search-btn"><i class='bx bx-search' ></i></button> -->
+				</div>
+			</form>
+			<!-- <input type="checkbox" id="switch-mode" hidden>
+			<label for="switch-mode" class="switch-mode"></label> -->
+			
+			<a href="#" class="profile">
+				<img src="../../img/avatar.jpg">
+			</a>
+			<label for="#">Ny Avo</label>
+			<i class="bx bx-wifi" style="color: #22c55e;"></i>
+			<a href="#" class="notification">
+				<i class='bx bxs-bell' ></i>
+				<span class="num">8</span>
+			</a>
+			
+
+<button type="button" class="options-btn" title="Plus d'options">
+    <i class="bx bx-dots-horizontal-rounded"></i>
+</button>
+<style>
+	
+/* Bouton options */
+.options-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    background: transparent;
+    color: #64748b;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Survol */
+.options-btn:hover {
+    background: #eaf2fc;
+    color: #3c91e6;
+    border-color: #d5e6fa;
+    box-shadow: 0 4px 12px rgba(60, 145, 230, 0.12);
+    transform: translateY(-2px);
+}
+
+/* Clic */
+.options-btn:active {
+    transform: scale(0.94);
+}
+
+/* Accessibilité clavier */
+.options-btn:focus-visible {
+    outline: 2px solid #3c91e6;
+    outline-offset: 3px;
+}
+
+</style>
+
+		</nav>
+		<!-- NAVBAR -->
+
+		<!-- MAIN -->
+	<main>
+    <div class="client-page">
+
+        <!-- EN-TÊTE -->
+        <div class="client-heading">
+            <div class="client-heading-icon">
+                <i class="bx bx-user-plus"></i>
+            </div>
+
+            <div>
+                <h1>Insertion / Suppression Bénéficiaire</h1>
+                <p>Gestion des sociétés et de leurs bénéficiaires</p>
+            </div>
+        </div>
+
+        <!-- STATISTIQUES -->
+       
+
+        <!-- CONTENU PRINCIPAL -->
+        <section class="client-content">
+
+            <div class="client-content-header">
+                <div>
+                    <h2>Liste des sociétés</h2>
+                    <p>Consultez, ajoutez ou supprimez les sociétés clientes.</p>
+                </div>
+
+                <div class="client-header-actions">
+                    <button type="button" class="client-btn client-btn-add"
+                            id="btnAjout">
+                        <i class="bx bx-plus"></i>
+                        Insertion
+                    </button>
+
+                    <button type="button" class="client-btn client-btn-delete"
+                            id="btnSuppression">
+                        <i class="bx bx-trash"></i>
+                        Suppression
+                    </button>
+                </div>
+            </div>
+
+            <!-- RECHERCHE -->
+            <form id="clientSearchForm" class="client-search">
+
+                <div class="client-field">
+                    <label for="searchSociete">Société</label>
+                    <div class="client-input-wrapper">
+                        <i class="bx bx-search"></i>
+                        <input type="text" id="searchSociete"
+                               placeholder="Rechercher une société...">
+                    </div>
+                </div>
+
+                <div class="client-field">
+                    <label for="searchDate">Date d'insertion</label>
+                    <div class="client-input-wrapper">
+                        <i class="bx bx-calendar"></i>
+                        <input type="date" id="searchDate">
+                    </div>
+                </div>
+
+                <button type="button" class="client-btn client-btn-search"
+                        id="btnReset">
+                    <i class="bx bx-refresh"></i>
+                    Réinitialiser
+                </button>
+            </form>
+
+            <!-- TABLEAU -->
+            <div class="client-table-container">
+    <table class="client-table">
+        <thead>
+            <tr>
+                <th style="display: none;">
+                    <input type="checkbox" id="selectAll"
+                           aria-label="Tout sélectionner" style="display: none;">
+                </th>
+                <th>Société</th>
+                <th>Nombre de bénéficiaires</th>
+                <th>Lien Mail</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="clientTableBody">
+            <!-- Généré par JavaScript -->
+        </tbody>
+    </table>
+
+    <div class="client-empty" id="emptyMessage">
+        <i class="bx bx-folder-open"></i>
+        <strong>Aucune société trouvée</strong>
+        <span>Ajoutez une société ou modifiez vos critères de recherche.</span>
+    </div>
+</div>
+
+            <div class="client-table-footer">
+                <!-- <span id="resultCount">0 société(s)</span> -->
+                <span>Gestion des clients MCI Care</span>
+            </div>
+
+        </section>
+    </div>
+
+    <!-- MODALE AJOUT / MODIFICATION -->
+    <div class="client-modal-overlay" id="clientModal">
+
+        <div class="client-modal">
+
+            <div class="client-modal-header">
+                <div>
+                    <h2 id="modalTitle">Ajouter une société</h2>
+                    <p>Veuillez renseigner les informations du client.</p>
+                </div>
+
+                <button type="button" class="client-modal-close"
+                        id="closeModal">
+                    <i class="bx bx-x"></i>
+                </button>
+            </div>
+
+            <form id="clientForm">
+
+                <input type="hidden" id="clientId">
+
+                <div class="client-modal-body">
+
+    <div class="client-form-group">
+        <label for="clientName">Nom de la société *</label>
+        <input type="text" id="clientName"
+               placeholder="Ex : MCI Care Madagascar"
+               required>
+    </div>
+
+    <div class="client-form-group">
+        <label for="clientNumber">Nombre de bénéficiaires *</label>
+        <input type="number" id="clientNumber"
+               min="0" step="1"
+               placeholder="Ex : 150"
+               required>
+    </div>
+
+    <div class="client-form-group">
+        <label for="clientMail">Lien Mail *</label>
+        <input type="text" id="clientMail"
+               placeholder="Ex : https://outlook.cloud.microsoft/mail/inbox/id/AAMkADgw"
+               required>
+    </div>
+
+    <div class="client-form-group">
+        <label for="clientDate">Date d'insertion *</label>
+        <input type="date" id="clientDate" required>
+    </div>
+
+    
+<div class="client-form-group client-status-group">
+
+    <label for="clientStatus">
+        <i class="bx bx-transfer-alt"></i>
+        Statut de l'opération <span>*</span>
+    </label>
+
+    <div class="client-status-select">
+        <i class="bx bx-list-check status-select-icon"></i>
+
+        <select id="clientStatus" required>
+            <option value="Insertion">Insertion</option>
+            <option value="Suppression">Suppression</option>
+        </select>
+
+        <i class="bx bx-chevron-down status-chevron"></i>
+    </div>
+
+    <small class="status-description">
+        Sélectionnez le type d'opération à effectuer.
+    </small>
+
+</div>
+<style>
+    
+/* GROUPE STATUT */
+
+.client-status-group {
+    grid-column: 1 / -1;
+}
+
+.client-status-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 9px;
+    color: #34445b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.client-status-group label i {
+    font-size: 18px;
+    color: #0879bd;
+}
+
+.client-status-group label span {
+    color: #dc3545;
+}
+
+/* SELECT PERSONNALISE */
+
+.client-status-select {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.client-status-select .status-select-icon {
+    position: absolute;
+    left: 13px;
+    z-index: 1;
+    font-size: 19px;
+    color: #0879bd;
+    pointer-events: none;
+}
+
+.client-status-select select {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 100%;
+    height: 46px;
+
+    padding: 0 42px 0 42px;
+
+    border: 1px solid #dce5ef;
+    border-radius: 9px;
+
+    background: linear-gradient(135deg, #ffffff, #f8fbff);
+
+    color: #263b53;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* FOCUS */
+
+.client-status-select select:focus {
+    border-color: #0879bd;
+    background: #ffffff;
+
+    box-shadow: 0 0 0 4px rgba(8, 121, 189, 0.10);
+}
+
+/* FLECHE */
+
+.client-status-select .status-chevron {
+    position: absolute;
+    right: 13px;
+    font-size: 20px;
+    color: #64748b;
+    pointer-events: none;
+    transition: transform 0.25s ease;
+}
+
+.client-status-select:focus-within .status-chevron {
+    transform: rotate(180deg);
+    color: #0879bd;
+}
+
+/* DESCRIPTION */
+
+.status-description {
+    display: block;
+    margin-top: 7px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+</style>
+
+
+</div>
+
+                <div class="client-modal-footer">
+                    <button type="button" class="client-btn client-btn-cancel"
+                            id="cancelModal">
+                        Annuler
+                    </button>
+
+                    <button type="submit" class="client-btn client-btn-add">
+                        <i class="bx bx-check"></i>
+                        Enregistrer
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION -->
+    <div class="client-toast" id="clientToast">
+        <i class="bx bx-check-circle"></i>
+        <span id="toastMessage">Opération réussie.</span>
+    </div>
+
+
+
+    <!-- FOOTER -->
+<footer class="mci-footer">
+    <div class="mci-footer-line"></div>
+
+    <div class="mci-footer-content">
+        <span class="footer-copyright">
+            <i class="bx bx-copyright"></i>
+            <span id="footerYear"></span> MCI Care Madagascar
+        </span>
+
+        <span class="footer-author">
+            Réalisé par
+            <strong>
+                <i class="bx bx-code-alt"></i>
+                Lova Ramarokoto
+            </strong>
+        </span>
+    </div>
+</footer>
+<style>
+    /* =====================================
+   FOOTER MCI CARE
+===================================== */
+
+
+</style>
+</main>
+
+<style>
+    /* =====================================
+   PAGE INSERTION / SUPPRESSION CLIENT
+===================================== */
+
+.client-page {
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+    color: #172b4d;
+}
+
+/* EN-TÊTE */
+
+.client-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.client-heading-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: #e0f2fe;
+    color: #0879bd;
+    font-size: 28px;
+}
+
+.client-heading h1 {
+    margin: 0 0 5px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.client-heading p {
+    margin: 0;
+    color: #8a97aa;
+    font-size: 13px;
+}
+
+/* STATISTIQUES */
+
+.client-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.client-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e5eaf1;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(23, 43, 77, 0.04);
+}
+
+.client-stat-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 24px;
+}
+
+.client-stat-icon.blue {
+    background: #e0f2fe;
+    color: #0879bd;
+}
+
+.client-stat-icon.green {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.client-stat-icon.orange {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.client-stat-card span {
+    display: block;
+    color: #8a97aa;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.client-stat-card strong {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+/* CARTE PRINCIPALE */
+
+.client-content {
+    background: #fff;
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+    padding: 23px;
+    box-shadow: 0 3px 12px rgba(23, 43, 77, 0.04);
+}
+
+.client-content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.client-content-header h2 {
+    font-size: 18px;
+    margin: 0 0 6px;
+    font-weight: 700;
+}
+
+.client-content-header p {
+    margin: 0;
+    color: #8a97aa;
+    font-size: 12px;
+}
+
+.client-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* BOUTONS */
+
+.client-btn {
+    border: none;
+    outline: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 11px 17px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    white-space: nowrap;
+}
+
+.client-btn i {
+    font-size: 17px;
+}
+
+.client-btn-add {
+    background: #0879bd;
+    color: #fff;
+}
+
+.client-btn-add:hover {
+    background: #07538a;
+    transform: translateY(-1px);
+}
+
+.client-btn-delete {
+    background: #fff1f2;
+    color: #dc3545;
+    border: 1px solid #fecdd3;
+}
+
+.client-btn-delete:hover {
+    background: #dc3545;
+    color: #fff;
+}
+
+.client-btn-search {
+    background: #e0f2fe;
+    color: #0879bd;
+    align-self: flex-end;
+}
+
+.client-btn-search:hover {
+    background: #0879bd;
+    color: #fff;
+}
+
+.client-btn-cancel {
+    background: #f1f5f9;
+    color: #526179;
+}
+
+/* RECHERCHE */
+
+.client-search {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    padding: 17px;
+    margin-bottom: 22px;
+    background: #f8fafc;
+    border: 1px solid #e5eaf1;
+    border-radius: 10px;
+}
+
+.client-field {
+    flex: 1;
+    min-width: 180px;
+}
+
+.client-field label,
+.client-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #526179;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.client-input-wrapper {
+    position: relative;
+}
+
+.client-input-wrapper i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8a97aa;
+    font-size: 18px;
+}
+
+.client-input-wrapper input {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px 0 38px;
+    box-sizing: border-box;
+    border: 1px solid #e5eaf1;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #172b4d;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.client-input-wrapper input:focus,
+.client-form-group input:focus {
+    border-color: #0879bd;
+    box-shadow: 0 0 0 3px rgba(8, 121, 189, 0.10);
+}
+
+/* TABLEAU */
+
+.client-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.client-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.client-table thead {
+    background: #f1f7fb;
+}
+
+.client-table th {
+    padding: 15px 13px;
+    /* text-align: center; */
+    color: #526179;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+.client-table td {
+    padding: 14px 13px;
+    border-bottom: 1px solid #edf0f5;
+    color: #526179;
+    font-size: 13px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.client-table tbody tr {
+    transition: background 0.2s;
+}
+
+.client-table tbody tr:hover {
+    background: #f8fbfe;
+}
+
+.client-table input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0879bd;
+    cursor: pointer;
+}
+
+.client-company {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #172b4d;
+    font-weight: 600;
+}
+
+.client-company-icon {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #e0f2fe;
+    color: #0879bd;
+    font-size: 18px;
+}
+
+.client-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 35px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #e0f2fe;
+    color: #0879bd;
+    font-weight: 700;
+}
+
+.client-mail {
+    color: #0879bd;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.client-mail:hover {
+    text-decoration: underline;
+}
+
+.client-date {
+    white-space: nowrap;
+    color: #64748b;
+}
+
+/* ACTIONS */
+
+.client-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.client-action-btn {
+    width: 33px;
+    height: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.client-edit {
+    background: #e0f2fe;
+    color: #0879bd;
+}
+
+.client-edit:hover {
+    background: #0879bd;
+    color: #fff;
+}
+
+.client-delete {
+    background: #fff1f2;
+    color: #dc3545;
+}
+
+.client-delete:hover {
+    background: #dc3545;
+    color: #fff;
+}
+
+/* AUCUN RÉSULTAT */
+
+.client-empty {
+    display: none;
+    padding: 45px 15px;
+    text-align: center;
+    color: #8a97aa;
+}
+
+.client-empty i {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 40px;
+    color: #94a3b8;
+}
+
+.client-empty strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #526179;
+    font-size: 14px;
+}
+
+.client-empty span {
+    font-size: 12px;
+}
+
+.client-table-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 16px;
+    color: #8a97aa;
+    font-size: 11px;
+}
+
+/* MODALE */
+
+.client-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.client-modal-overlay.show {
+    display: flex;
+}
+
+.client-modal {
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.18);
+    animation: clientModalIn 0.25s ease;
+}
+
+@keyframes clientModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.client-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 23px;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.client-modal-header h2 {
+    margin: 0 0 5px;
+    color: #172b4d;
+    font-size: 18px;
+}
+
+.client-modal-header p {
+    margin: 0;
+    color: #8a97aa;
+    font-size: 12px;
+}
+
+.client-modal-close {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: #526179;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.client-modal-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+    padding: 23px;
+}
+
+.client-form-group input {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    box-sizing: border-box;
+    border: 1px solid #e5eaf1;
+    border-radius: 8px;
+    outline: none;
+    color: #172b4d;
+    font-size: 13px;
+}
+
+.client-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 23px;
+    border-top: 1px solid #e5eaf1;
+}
+
+/* TOAST */
+
+/* NOTIFICATION TOAST */
+
+.client-toast {
+    position: fixed;
+    z-index: 999999;
+    top: 25px;
+    right: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-width: 280px;
+    max-width: calc(100vw - 40px);
+
+    padding: 15px 20px;
+
+    border-radius: 10px;
+
+    background: #15803d;
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-15px);
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease;
+}
+
+.client-toast.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.client-toast i {
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .client-toast {
+        left: 15px;
+        right: 15px;
+        top: 15px;
+        min-width: 0;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .client-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .client-search {
+        flex-wrap: wrap;
+    }
+
+    .client-field {
+        min-width: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .client-page {
+        padding: 15px;
+    }
+
+    .client-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .client-content {
+        padding: 15px;
+    }
+
+    .client-content-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .client-header-actions {
+        width: 100%;
+    }
+
+    .client-header-actions .client-btn {
+        flex: 1;
+    }
+
+    .client-search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .client-field {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .client-btn-search {
+        align-self: stretch;
+    }
+
+    .client-modal-body {
+        grid-template-columns: 1fr;
+    }
+
+    .client-table-footer {
+        flex-direction: column;
+    }
+
+    .client-toast {
+        left: 15px;
+        right: 15px;
+        top: 15px;
+    }
+}
+/* STATUT DANS LE TABLEAU */
+
+.client-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.client-status.insertion {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.client-status.suppression {
+    background: #fff1f2;
+    color: #dc3545;
+}
+
+.client-status::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+/* =====================================
+   BOUTON CONSULTER MAIL
+===================================== */
+
+.client-mail {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 8px 13px;
+
+    /* background: #eaf4ff; */
+    color: #0879bd;
+
+    /* border: 1px solid #c9e3f8; */
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all 0.25s ease;
+}
+
+.client-mail i {
+    font-size: 17px;
+}
+
+
+</style>
+<script>
+   
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    "use strict";
+
+    // ==========================================
+    // 1. CONFIGURATION ET ELEMENTS HTML
+    // ==========================================
+
+    const STORAGE_KEY = "mci_care_clients_v1";
+
+    const tableBody = document.getElementById("clientTableBody");
+    const modal = document.getElementById("clientModal");
+    const form = document.getElementById("clientForm");
+
+    const searchSociete = document.getElementById("searchSociete");
+    const searchDate = document.getElementById("searchDate");
+
+    const selectAll = document.getElementById("selectAll");
+
+    const btnAjout = document.getElementById("btnAjout");
+    const btnSuppression = document.getElementById("btnSuppression");
+
+    const clientStatus = document.getElementById("clientStatus");
+
+    const emptyMessage = document.getElementById("emptyMessage");
+    const resultCount = document.getElementById("resultCount");
+
+    const toast = document.getElementById("clientToast");
+    const toastMessage = document.getElementById("toastMessage");
+
+    let clients = [];
+    let modalMode = "Insertion";
+    let toastTimer = null;
+
+    // Vérification des éléments essentiels
+    if (!tableBody || !modal || !form) {
+        console.error("Erreur : certains éléments HTML essentiels sont introuvables.");
+        return;
+    }
+
+
+    // ==========================================
+    // 2. CHARGEMENT DES DONNEES
+    // ==========================================
+
+    function loadClients() {
+
+        try {
+
+            const savedClients = localStorage.getItem(STORAGE_KEY);
+
+            clients = savedClients ? JSON.parse(savedClients) : [];
+
+            if (!Array.isArray(clients)) {
+                clients = [];
+            }
+
+            // Compatibilité avec les anciennes données
+            clients = clients.map(client => ({
+                ...client,
+                status: client.status || "Insertion"
+            }));
+
+        } catch (error) {
+
+            console.error("Erreur de chargement :", error);
+
+            clients = [];
+
+            showToast(
+                "Impossible de charger les données enregistrées.",
+                true
+            );
+        }
+    }
+
+
+    // ==========================================
+    // 3. SAUVEGARDE DES DONNEES
+    // ==========================================
+
+    function saveClients() {
+
+        try {
+
+            localStorage.setItem(
+                STORAGE_KEY,
+                JSON.stringify(clients)
+            );
+
+            return true;
+
+        } catch (error) {
+
+            console.error("Erreur de sauvegarde :", error);
+
+            showToast(
+                "Impossible de sauvegarder les données.",
+                true
+            );
+
+            return false;
+        }
+    }
+
+
+    // ==========================================
+    // 4. SECURISATION HTML
+    // ==========================================
+
+    function escapeHTML(value) {
+
+        return String(value ?? "").replace(/[&<>"']/g, character => {
+
+            const entities = {
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#039;"
+            };
+
+            return entities[character];
+        });
+    }
+
+
+    // ==========================================
+    // 5. NOTIFICATION TOAST
+    // ==========================================
+
+    function showToast(message, isError = false) {
+
+        if (!toast || !toastMessage) {
+            console.error("Notification Toast introuvable :", message);
+            return;
+        }
+
+        const toastIcon = toast.querySelector("i");
+
+        // Message
+        toastMessage.textContent = message;
+
+        // Couleur
+        toast.style.backgroundColor = isError
+            ? "#dc3545"
+            : "#15803d";
+
+        // Icône
+        if (toastIcon) {
+
+            toastIcon.className = isError
+                ? "bx bx-error-circle"
+                : "bx bx-check-circle";
+        }
+
+        // Réinitialiser le précédent minuteur
+        clearTimeout(toastTimer);
+
+        // Réinitialiser l'animation
+        toast.classList.remove("show");
+
+        // Forcer le navigateur à recalculer l'affichage
+        void toast.offsetWidth;
+
+        // Afficher la notification
+        toast.classList.add("show");
+
+        // Masquer après 3,5 secondes
+        toastTimer = setTimeout(function () {
+
+            toast.classList.remove("show");
+
+        }, 3500);
+    }
+
+
+    // ==========================================
+    // 6. GESTION DES STATISTIQUES
+    // ==========================================
+
+    function updateStats() {
+
+        const totalBeneficiaires = clients.reduce(
+            (total, client) => total + Number(client.number || 0),
+            0
+        );
+
+        const totalMails = clients.filter(
+            client => client.mail && client.mail.trim() !== ""
+        ).length;
+
+        // Les statistiques sont facultatives.
+        // Leur absence ne doit jamais interrompre le script.
+
+        const totalSocietesElement =
+            document.getElementById("totalSocietes");
+
+        const totalBeneficiairesElement =
+            document.getElementById("totalBeneficiaires");
+
+        const totalMailsElement =
+            document.getElementById("totalMails");
+
+        if (totalSocietesElement) {
+            totalSocietesElement.textContent = clients.length;
+        }
+
+        if (totalBeneficiairesElement) {
+            totalBeneficiairesElement.textContent =
+                totalBeneficiaires.toLocaleString("fr-FR");
+        }
+
+        if (totalMailsElement) {
+            totalMailsElement.textContent = totalMails;
+        }
+    }
+
+
+    // ==========================================
+    // 7. AFFICHAGE DU TABLEAU
+    // ==========================================
+
+    function renderTable() {
+
+        const companyQuery = searchSociete
+            ? searchSociete.value.trim().toLowerCase()
+            : "";
+
+        const dateQuery = searchDate
+            ? searchDate.value
+            : "";
+
+        // Filtrage
+        const filteredClients = clients.filter(client => {
+
+            const name = String(client.name || "").toLowerCase();
+
+            const matchesName = name.includes(companyQuery);
+
+            const matchesDate = !dateQuery || client.date === dateQuery;
+
+            return matchesName && matchesDate;
+        });
+
+        // Vider le tableau
+        tableBody.innerHTML = "";
+
+        // Nombre de résultats
+        // if (resultCount) {
+
+        //     resultCount.textContent =
+        //         `${filteredClients.length} société(s)`;
+        // }
+
+        // Message aucun résultat
+        if (emptyMessage) {
+
+            emptyMessage.style.display =
+                filteredClients.length === 0 ? "block" : "none";
+        }
+
+        // Génération des lignes
+        filteredClients.forEach(client => {
+
+            const row = document.createElement("tr");
+
+            const statusClass = client.status === "Suppression"
+                ? "suppression"
+                : "insertion";
+
+            const safeId = escapeHTML(client.id);
+
+            const safeName = escapeHTML(client.name);
+
+            const safeNumber = Number(client.number || 0)
+                .toLocaleString("fr-FR");
+
+            const safeMail = escapeHTML(client.mail);
+
+            const safeStatus = escapeHTML(client.status);
+
+            row.innerHTML = `
+
+                <td>
+                    <div class="client-company">
+
+                        <span>${safeName}</span>
+
+                    </div>
+                </td>
+
+                <td>
+                    <span class="client-number">
+                        ${safeNumber}
+                    </span>
+                </td>
+
+                <td>
+    <a class="client-mail"
+       href="${escapeHTML(client.mail)}"
+       target="_blank"
+       rel="noopener noreferrer"
+       title="Consulter le lien mail">
+
+        <i class="bx bx-envelope"></i>
+        Consulter mail
+
+    </a>
+</td>
+
+                <td>
+                    <span class="client-status ${statusClass}">
+                        ${safeStatus}
+                    </span>
+                </td>
+
+                <td>
+                    <div class="client-actions">
+
+                        <button
+                            type="button"
+                            class="client-action-btn client-edit"
+                            data-action="edit"
+                            data-id="${safeId}"
+                            title="Modifier">
+
+                            <i class="bx bx-edit"></i>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="client-action-btn client-delete"
+                            data-action="delete"
+                            data-id="${safeId}"
+                            title="Supprimer">
+
+                            <i class="bx bx-trash"></i>
+
+                        </button>
+
+                    </div>
+                </td>
+
+            `;
+
+            tableBody.appendChild(row);
+        });
+
+        // Mise à jour des statistiques
+        updateStats();
+
+        // Réinitialisation de la sélection générale
+        if (selectAll) {
+
+            selectAll.checked = false;
+            selectAll.indeterminate = false;
+        }
+    }
+
+
+    // ==========================================
+    // 8. OUVERTURE DE LA MODALE
+    // ==========================================
+
+    function openModal(client = null, mode = "Insertion") {
+
+        form.reset();
+
+        modalMode = client ? "Modification" : mode;
+
+        document.getElementById("clientId").value =
+            client ? client.id : "";
+
+        document.getElementById("modalTitle").textContent =
+            client
+                ? "Modifier une société"
+                : mode === "Suppression"
+                    ? "Enregistrer une suppression"
+                    : "Ajouter une société";
+
+        document.getElementById("clientName").value =
+            client ? client.name : "";
+
+        document.getElementById("clientNumber").value =
+            client ? client.number : "";
+
+        document.getElementById("clientMail").value =
+            client ? client.mail : "";
+
+        document.getElementById("clientDate").value =
+            client
+                ? client.date
+                : new Date().toISOString().slice(0, 10);
+
+       
+        clientStatus.value = client
+            ? (client.status || "Insertion")
+            : mode;
+
+      
+        modal.classList.add("show");
+    }
+
+
+    
+
+    function closeModal() {
+
+        modal.classList.remove("show");
+
+        form.reset();
+
+        modalMode = "Insertion";
+    }
+
+
+   
+    if (btnAjout) {
+
+        btnAjout.addEventListener("click", function () {
+
+            openModal(null, "Insertion");
+
+        });
+    }
+
+
+    // ==========================================
+    // 11. BOUTON SUPPRESSION
+    // ==========================================
+
+    if (btnSuppression) {
+
+        btnSuppression.addEventListener("click", function () {
+
+            openModal(null, "Suppression");
+
+        });
+    }
+
+
+    // ==========================================
+    // 12. FERMETURE MODALE
+    // ==========================================
+
+    const closeButton = document.getElementById("closeModal");
+
+    const cancelButton = document.getElementById("cancelModal");
+
+    if (closeButton) {
+        closeButton.addEventListener("click", closeModal);
+    }
+
+    if (cancelButton) {
+        cancelButton.addEventListener("click", closeModal);
+    }
+
+    modal.addEventListener("click", function (event) {
+
+        if (event.target === modal) {
+            closeModal();
+        }
+    });
+
+    // Fermeture avec la touche Escape
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape" && modal.classList.contains("show")) {
+            closeModal();
+        }
+    });
+
+
+    // ==========================================
+    // 13. ENREGISTREMENT / MODIFICATION
+    // ==========================================
+
+    form.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const id = document.getElementById("clientId").value;
+
+        const name = document.getElementById("clientName")
+            .value.trim();
+
+        const numberValue = document.getElementById("clientNumber")
+            .value;
+
+        const mail = document.getElementById("clientMail")
+            .value.trim();
+
+        const date = document.getElementById("clientDate")
+            .value;
+
+        const status = clientStatus.value;
+
+        const number = Number(numberValue);
+
+        // Validation des champs
+        if (
+            !name ||
+            numberValue === "" ||
+            !Number.isInteger(number) ||
+            number < 0 ||
+            !mail ||
+            !date ||
+            !["Insertion", "Suppression"].includes(status)
+        ) {
+
+            showToast(
+                "Veuillez vérifier les informations saisies.",
+                true
+            );
+
+            return;
+        }
+
+        // Vérification des doublons
+        // const duplicate = clients.some(client =>
+
+        //     String(client.name || "").toLowerCase() === name.toLowerCase()
+        //     && String(client.id) !== id
+
+        // );
+
+        // if (duplicate) {
+
+        //     showToast(
+        //         "Cette société existe déjà.",
+        //         true
+        //     );
+
+        //     return;
+        // }
+
+        // Sauvegarde temporaire pour pouvoir annuler
+        const previousClients = [...clients];
+
+        // MODIFICATION
+        if (id) {
+
+            clients = clients.map(client => {
+
+                if (String(client.id) === id) {
+
+                    return {
+                        ...client,
+                        name,
+                        number,
+                        mail,
+                        date,
+                        status
+                    };
+                }
+
+                return client;
+            });
+
+        }
+
+        // NOUVELLE INSERTION
+        else {
+
+            const newClient = {
+
+                id: window.crypto?.randomUUID
+                    ? window.crypto.randomUUID()
+                    : String(Date.now()) +
+                      Math.random().toString(16).slice(2),
+
+                name,
+                number,
+                mail,
+                date,
+                status
+            };
+
+            clients.push(newClient);
+        }
+
+        // Sauvegarder avant de confirmer l'opération
+        if (!saveClients()) {
+
+            clients = previousClients;
+
+            return;
+        }
+
+        // Fermer la modale
+        closeModal();
+
+        // Actualiser le tableau
+        renderTable();
+
+        // MESSAGE DE SUCCES
+        if (id) {
+
+            showToast("Société modifiée avec succès.");
+
+        } else if (status === "Insertion") {
+
+            showToast("Insertion enregistrée avec succès.");
+
+        } else {
+
+            showToast("Suppression enregistrée avec succès.");
+        }
+
+    });
+
+
+    // ==========================================
+    // 14. ACTIONS MODIFIER / SUPPRIMER
+    // ==========================================
+
+    tableBody.addEventListener("click", function (event) {
+
+        const button = event.target.closest("button[data-action]");
+
+        if (!button) return;
+
+        const id = button.dataset.id;
+
+        const client = clients.find(item =>
+            String(item.id) === id
+        );
+
+        if (!client) return;
+
+        // MODIFICATION
+        if (button.dataset.action === "edit") {
+
+            openModal(client);
+
+        }
+
+        // SUPPRESSION DEFINITIVE
+        if (button.dataset.action === "delete") {
+
+            const confirmed = confirm(
+
+                `Voulez-vous vraiment supprimer la société "${client.name}" ?`
+
+            );
+
+            if (!confirmed) return;
+
+            const previousClients = [...clients];
+
+            clients = clients.filter(item =>
+                String(item.id) !== id
+            );
+
+            if (!saveClients()) {
+
+                clients = previousClients;
+
+                return;
+            }
+
+            renderTable();
+
+            showToast("Société supprimée avec succès.");
+        }
+
+    });
+
+
+    // ==========================================
+    // 15. SELECTION GENERALE
+    // ==========================================
+
+    if (selectAll) {
+
+        selectAll.addEventListener("change", function () {
+
+            document.querySelectorAll(".client-checkbox")
+                .forEach(checkbox => {
+
+                    checkbox.checked = selectAll.checked;
+
+                });
+        });
+    }
+
+
+    // ==========================================
+    // 16. MISE A JOUR DE LA SELECTION
+    // ==========================================
+
+    tableBody.addEventListener("change", function (event) {
+
+        if (!event.target.classList.contains("client-checkbox")) {
+            return;
+        }
+
+        if (!selectAll) return;
+
+        const checkboxes = [
+            ...document.querySelectorAll(".client-checkbox")
+        ];
+
+        const checkedCount = checkboxes.filter(
+            checkbox => checkbox.checked
+        ).length;
+
+        selectAll.checked =
+            checkboxes.length > 0 &&
+            checkedCount === checkboxes.length;
+
+        selectAll.indeterminate =
+            checkedCount > 0 &&
+            checkedCount < checkboxes.length;
+    });
+
+
+    // ==========================================
+    // 17. RECHERCHE
+    // ==========================================
+
+    if (searchSociete) {
+
+        searchSociete.addEventListener("input", renderTable);
+    }
+
+    if (searchDate) {
+
+        searchDate.addEventListener("change", renderTable);
+    }
+
+
+    // ==========================================
+    // 18. REINITIALISATION DES FILTRES
+    // ==========================================
+
+    const btnReset = document.getElementById("btnReset");
+
+    const clientSearchForm =
+        document.getElementById("clientSearchForm");
+
+    if (btnReset && clientSearchForm) {
+
+        btnReset.addEventListener("click", function () {
+
+            clientSearchForm.reset();
+
+            renderTable();
+
+        });
+    }
+
+
+    // ==========================================
+    // 19. INITIALISATION
+    // ==========================================
+
+    loadClients();
+
+    renderTable();
+
+    console.log("MCI Care : gestion des sociétés initialisée.");
+
+});
+
+
+</script>
+		<!-- MAIN -->
+	</section>
+    
+	<!-- CONTENT -->
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../../Include/script.js"></script>
+</html>

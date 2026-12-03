@@ -1,0 +1,960 @@
+
+
+/* Modal de détails : niveau inférieur */
+#detailsModal {
+    z-index: 100000;
+}
+
+/* Modal de modification : niveau supérieur */
+#entryModal {
+    z-index: 100010;
+}
+
+/* Modal de suivi médical : niveau supérieur */
+#medicalModal {
+    z-index: 100020;
+}
+:root {
+    --mci-blue:#0879bd;
+    --mci-dark:#07538a;
+    --mci-cyan:#25c3eb;
+    --mci-green:#12a879;
+    --mci-red:#dc3545;
+    --mci-text:#183451;
+    --mci-muted:#8492a5;
+    --mci-border:#e5ebf2;
+    --mci-bg:#f5f8fc;
+}
+
+#content main.dashboard {
+    padding:25px 28px 90px;
+    min-height:calc(100vh - 70px);
+    box-sizing:border-box;
+}
+
+.page-heading {
+    display:flex;
+    align-items:center;
+    gap:16px;
+    margin-bottom:25px;
+}
+
+.heading-icon {
+    width:54px;
+    height:54px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:28px;
+    border-radius:14px;
+    background:linear-gradient(135deg,#0878bd,#25c3eb);
+    box-shadow:0 5px 12px #25c3eb35;
+}
+
+.page-heading h1 {
+    margin:0 0 7px;
+    color:var(--mci-text);
+    font-size:25px;
+    font-weight:750;
+}
+
+.breadcrumb {
+    display:flex;
+    align-items:center;
+    gap:7px;
+    font-size:13px;
+    color:#8191a5;
+}
+
+.breadcrumb b {color:#0c9fca}
+
+.category-cards {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+    margin-bottom:25px;
+}
+
+.category-card {
+    --accent:#1d4ed8;
+    --soft:#dbeafe;
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:13px;
+    width:100%;
+    min-width:0;
+    padding:16px;
+    border:1px solid #dce6f0;
+    border-left:4px solid var(--accent);
+    border-radius:16px;
+    background:linear-gradient(135deg,#fff,var(--soft));
+    cursor:pointer;
+    text-align:left;
+    box-shadow:0 4px 14px #0f172a08;
+    transition:.25s;
+}
+
+.category-card img {width:50px;height:50px;object-fit:contain}
+
+.category-card:hover {
+    transform:translateY(-4px);
+    box-shadow:0 10px 24px #0f172a12;
+}
+
+.category-card.active {
+    outline:2px solid var(--accent);
+    box-shadow:0 7px 20px #0f172a12;
+}
+
+.category-card.rd {--accent:#047857;--soft:#d1fae5}
+.category-card.urgent {--accent:#b91c1c;--soft:#fee2e2}
+
+.cat-icon {
+    width:53px;
+    height:53px;
+    flex:0 0 53px;
+    display:grid;
+    place-items:center;
+    background:#ffffffdf;
+    border-radius:13px;
+    color:var(--accent);
+    font-size:28px;
+}
+
+.cat-copy {display:flex;flex-direction:column;gap:5px;min-width:0}
+.cat-copy small {color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.7px}
+.cat-copy strong {color:#1e293b;font-size:17px}
+
+.cat-count {
+    margin-left:auto;
+    min-width:28px;
+    height:28px;
+    padding:0 6px;
+    display:grid;
+    place-items:center;
+    background:white;
+    color:var(--accent);
+    border-radius:30px;
+    font-size:12px;
+    font-weight:800;
+}
+
+.panel {
+    margin-top:18px;
+    overflow:hidden;
+    background:white;
+    border:1px solid var(--mci-border);
+    border-radius:16px;
+    box-shadow:0 5px 20px #16345108;
+}
+
+.panel-head {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    padding:20px 22px;
+    border-bottom:1px solid #edf1f6;
+    flex-wrap:wrap;
+}
+
+.panel-title {display:flex;align-items:center;gap:11px}
+.panel-title .title-icon {
+    width:54px;
+    height:54px;
+    flex:0 0 54px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#e8f4fc;
+    border-radius:11px;
+}
+
+.panel-title .title-icon img {width:50px;height:50px;object-fit:contain}
+.panel-title h2 {margin:0;color:var(--mci-text);font-size:17px}
+.panel-title p {margin:4px 0 0;color:var(--mci-muted);font-size:12px}
+
+.btn {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    padding:10px 14px;
+    border:none;
+    border-radius:9px;
+    font-size:13px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.btn:hover:not(:disabled) {transform:translateY(-2px)}
+.btn:disabled,.icon-btn:disabled {opacity:.45;cursor:not-allowed;transform:none}
+
+.btn-primary {
+    background:linear-gradient(135deg,#0879bd,#159bd0);
+    color:white;
+    box-shadow:0 4px 10px #0879bd25;
+}
+
+.btn-green {color:#087d52;background:#e5f7ef;border:1px solid #c7efdc}
+.btn-red {color:#c62828;background:#fff0f0;border:1px solid #ffd6d6}
+.btn-light {color:#475569;background:#f1f5f9;border:1px solid #e2e8f0}
+.btn-small {padding:7px 9px;font-size:12px}
+
+.toolbar {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:16px 22px;
+    flex-wrap:wrap;
+}
+
+.search-box {position:relative;flex:1 1 220px;max-width:350px}
+.search-box i {
+    position:absolute;
+    left:12px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#91a0b2;
+    font-size:19px;
+}
+
+.search-box input,.filter-date {
+    width:100%;
+    box-sizing:border-box;
+    padding:11px 12px 11px 38px;
+    border:1px solid #dce5ef;
+    border-radius:9px;
+    outline:none;
+    font-size:13px;
+}
+
+.filter-date {width:auto;min-width:160px;padding-left:12px}
+.search-box input:focus,.filter-date:focus {
+    border-color:var(--mci-blue);
+    box-shadow:0 0 0 3px #0879bd14;
+}
+
+.table-wrap {width:100%;overflow-x:auto}
+table {width:100%;border-collapse:collapse;min-width:950px}
+thead {background:#f6f9fc}
+th {
+    padding:14px;
+    text-align:left;
+    color:#64748b;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:.4px;
+    white-space:nowrap;
+}
+td {
+    padding:14px;
+    border-top:1px solid #edf1f5;
+    color:#334155;
+    font-size:13px;
+    vertical-align:middle;
+}
+tbody tr:hover {background:#f9fcff}
+.cell-main {color:#173b5c;font-weight:750}
+.cell-sub {display:block;margin-top:4px;color:#8a98a9;font-size:11px}
+
+.status-pill {
+    display:inline-flex;
+    padding:5px 9px;
+    border-radius:20px;
+    background:#e8f4fc;
+    color:#0879bd;
+    font-size:11px;
+    font-weight:800;
+}
+
+.sent-pill {background:#e6f7ef;color:#087d52}
+.pending-pill {background:#fff6df;color:#9a6700}
+
+.action-group {display:flex;align-items:center;gap:6px}
+.icon-btn {
+    width:33px;
+    height:33px;
+    display:grid;
+    place-items:center;
+    border:1px solid #e3eaf1;
+    border-radius:8px;
+    background:white;
+    color:#64748b;
+    cursor:pointer;
+    font-size:18px;
+}
+.icon-btn:hover:not(:disabled) {color:var(--mci-blue);background:#edf6fd}
+.icon-btn.delete:hover:not(:disabled) {color:#c62828;background:#fff0f0}
+
+.empty-state {padding:42px 15px;text-align:center;color:#8a98a9}
+.empty-state i {font-size:40px;color:#b7c7d8}
+.empty-state strong {display:block;margin:8px 0 4px;color:#526579}
+.pagination-info {padding:13px 22px;color:#8191a5;font-size:12px;border-top:1px solid #edf1f5}
+
+.modal-backdrop {
+    position:fixed;
+    inset:0;
+    z-index:100000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:18px;
+    background:#10233880;
+    overflow-y:auto;
+}
+.modal-backdrop.show {display:flex}
+
+.modal {
+    width:min(760px,100%);
+    max-height:calc(100vh - 36px);
+    overflow:auto;
+    background:white;
+    border-radius:17px;
+    box-shadow:0 25px 70px #0003;
+}
+.modal.wide {width:min(1150px,100%)}
+
+.modal-head {
+    position:sticky;
+    top:0;
+    z-index:2;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:18px 22px;
+    background:white;
+    border-bottom:1px solid #edf1f5;
+}
+.modal-head h3 {margin:0;color:var(--mci-text);font-size:18px}
+.modal-close {
+    width:35px;height:35px;border:none;border-radius:9px;
+    background:#f1f5f9;color:#64748b;font-size:22px;cursor:pointer;
+}
+.modal-body {padding:21px 22px}
+.modal-foot {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+    padding:15px 22px;
+    border-top:1px solid #edf1f5;
+}
+
+.form-grid {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:19px 20px;
+    padding:5px 2px 12px;
+}
+
+.form-group {display:flex;flex-direction:column;gap:8px;min-width:0}
+.form-group.full-width {grid-column:1/-1}
+.form-group label {color:#344b63;font-size:12px;font-weight:750}
+.required {color:#dc3545}
+
+.form-group input,.form-group select,.form-group textarea {
+    width:100%;
+    box-sizing:border-box;
+    min-height:44px;
+    padding:11px 13px;
+    color:#183451;
+    background:#f9fbfe;
+    border:1px solid #dce6f0;
+    border-radius:10px;
+    font-family:inherit;
+    font-size:13px;
+    outline:none;
+    transition:.25s;
+}
+
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus {
+    background:white;
+    border-color:#0879bd;
+    box-shadow:0 0 0 3px #0879bd19;
+}
+
+.form-group input:disabled {background:#eef3f8;color:#8796a8;cursor:not-allowed}
+.form-group textarea {min-height:95px;resize:vertical;line-height:1.6}
+
+.wizard-top {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    padding:12px 14px;
+    margin-bottom:17px;
+    background:linear-gradient(110deg,#f0f8ff,#fff);
+    border:1px solid #e0edf7;
+    border-radius:11px;
+}
+
+.step-counter {color:#526579;font-size:12px;font-weight:700}
+.step-counter strong {color:var(--mci-blue);font-size:17px}
+
+.fixed-summary {
+    display:none;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px;
+    margin-bottom:17px;
+    padding:13px;
+    background:#f2f8fd;
+    border:1px solid #dcebf7;
+    border-radius:12px;
+}
+
+.summary-chip {padding:10px 12px;border:1px solid #e4edf5;border-radius:10px;background:#fbfdff}
+.summary-chip small {display:block;margin-bottom:4px;color:#8a98a9;font-size:10px}
+.summary-chip strong {display:block;color:#26445f;font-size:12px;overflow-wrap:anywhere}
+
+.details-meta {display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
+.details-toolbar {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    margin-bottom:18px;
+    flex-wrap:wrap;
+}
+
+.search-modification {
+    display:flex;
+    align-items:center;
+    gap:11px;
+    width:100%;
+    max-width:390px;
+    min-height:43px;
+    padding:0 13px;
+    box-sizing:border-box;
+    background:#f7faff;
+    border:1px solid #dce7f2;
+    border-radius:10px;
+}
+.search-modification:focus-within {
+    background:white;
+    border-color:#0879bd;
+    box-shadow:0 0 0 3px #0879bd15;
+}
+.search-modification i {color:#0879bd;font-size:20px}
+.search-modification input {
+    flex:1;width:100%;min-width:0;border:none;outline:none;
+    background:transparent;color:#183451;font-size:13px;
+}
+.search-label {
+    padding:5px 8px;border-radius:6px;background:#e5f2fc;
+    color:#0879bd;font-size:9px;font-weight:800;letter-spacing:.5px;
+}
+
+.toast-area {
+    position:fixed;top:22px;right:22px;z-index:110000;
+    display:flex;flex-direction:column;gap:9px;
+}
+.toast {
+    max-width:360px;padding:12px 16px;border-radius:10px;
+    background:#173b5c;color:white;box-shadow:0 8px 25px #0002;font-size:13px;
+}
+.toast.success {background:#087d52}
+.toast.error {background:#b42332}
+
+.options-btn {
+    display:inline-flex;align-items:center;justify-content:center;
+    width:40px;height:40px;border:1px solid transparent;
+    border-radius:12px;background:transparent;color:#64748b;
+    font-size:24px;cursor:pointer;transition:.25s;
+}
+.options-btn:hover {background:#eaf2fc;color:#3c91e6;border-color:#d5e6fa;transform:translateY(-2px)}
+.options-btn:active {transform:scale(.94)}
+.options-btn:focus-visible {outline:2px solid #3c91e6;outline-offset:3px}
+
+#sidebar .brand {
+    width:98%;height:115px;min-height:115px;padding:12px;
+    display:flex;align-items:center;justify-content:space-between;
+    gap:10px;border-radius:14px;box-sizing:border-box;overflow:hidden;
+    background:linear-gradient(135deg,#fff,#f0f7ff);
+    border-bottom:1px solid rgba(60,145,230,.15);
+}
+#sidebar .brand .brand-logo {
+    display:block;flex:0 0 58px;width:58px;height:58px;
+    object-fit:contain;margin:0;transition:transform .3s;
+}
+#sidebar .brand .brand-collaboration {
+    position:relative;flex:1 1 auto;min-width:0;height:91px;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;border-radius:14px;padding:5px;
+    background:linear-gradient(145deg,#e8f3ff,#fff 55%,#d9ecff);
+    border:1px solid rgba(60,145,230,.25);
+    box-shadow:0 4px 12px rgba(35,94,160,.1),inset 0 1px 0 #ffffff;
+    transition:all .3s;
+}
+#sidebar .brand .collaboration-img {
+    display:block;width:100%;height:100%;object-fit:contain;
+    object-position:center;margin:0;border-radius:9px;transition:transform .35s;
+}
+#sidebar .brand:hover .brand-logo {transform:scale(1.06)}
+#sidebar .brand:hover .brand-collaboration {border-color:#3c91e6;box-shadow:0 6px 18px rgba(60,145,230,.18)}
+#sidebar .brand:hover .collaboration-img {transform:scale(1.04)}
+#sidebar.hide .brand {width:60px;min-height:70px;height:70px;justify-content:center}
+#sidebar.hide .brand .brand-logo {flex:0 0 42px;width:42px;height:42px}
+#sidebar.hide .brand .brand-collaboration {display:none}
+
+@media(max-width:900px) {
+    #content main.dashboard {padding:18px 15px 90px}
+    .category-cards {gap:10px}
+    .category-card {padding:11px;gap:8px}
+    .cat-copy strong {font-size:14px}
+}
+@media(max-width:650px) {
+    .category-cards {grid-template-columns:1fr}
+    .form-grid {grid-template-columns:1fr}
+    .form-group.full-width {grid-column:auto}
+    .fixed-summary {grid-template-columns:1fr}
+    .panel-head {padding:15px}
+    .toolbar {padding:13px}
+    .mci-footer-content {justify-content:center}
+    .mci-footer {padding:10px}
+    .details-toolbar {align-items:stretch;flex-direction:column}
+    .search-modification {max-width:100%}
+    .details-toolbar .btn {width:100%}
+}
+@media(prefers-reduced-motion:reduce) {
+    #sidebar .brand *,#sidebar .brand *::before,#sidebar .brand *::after {transition:none!important}
+}
+
+/* ==========================================
+   MODAL DETAILS - AFFICHAGE PLEIN ÉCRAN
+   Hauteur automatique sans scroll général
+========================================== */
+
+#detailsModal {
+    padding: 0;
+    align-items: stretch;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Conteneur principal */
+#detailsModal .modal.wide {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+    margin: 0;
+    border-radius: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+/* En-tête toujours visible */
+#detailsModal .modal-head {
+    flex: 0 0 auto;
+    min-height: 65px;
+    box-sizing: border-box;
+}
+
+/* Corps : prend automatiquement l'espace restant */
+#detailsModal .modal-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 15px 22px;
+}
+
+/* Informations du dossier */
+#detailsModal .details-meta {
+    flex: 0 0 auto;
+    margin-bottom: 12px;
+}
+
+/* Barre de recherche et insertion */
+#detailsModal .details-toolbar {
+    flex: 0 0 auto;
+    margin-bottom: 12px;
+}
+
+/* Zone du tableau */
+#detailsModal .table-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    overflow: auto;
+    border: 1px solid #e5ebf2;
+    border-radius: 10px;
+}
+
+/* Tableau */
+#detailsModal #detailsBodyTable {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* En-tête du tableau fixe */
+#detailsModal #detailsBodyTable thead {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #f6f9fc;
+}
+
+/* Pied du modal toujours visible */
+#detailsModal .modal-foot {
+    flex: 0 0 auto;
+    min-height: 65px;
+    box-sizing: border-box;
+    background: white;
+}
+
+/* Responsive */
+@media(max-width: 650px) {
+    #detailsModal .modal-body {
+        padding: 12px;
+    }
+
+    #detailsModal .modal-head,
+    #detailsModal .modal-foot {
+        padding: 12px;
+    }
+}
+
+   /* ==========================================
+   SUPERPOSITION DES MODALES
+========================================== */
+
+/* Modal de détails : niveau inférieur */
+#detailsModal {
+   
+    z-index: 100000;
+}
+
+/* Modal de modification : niveau supérieur */
+#entryModal {
+    z-index: 100010;
+}
+
+/* Modal de suivi médical : niveau supérieur */
+#medicalModal {
+    z-index: 100020;
+}
+    .workflow-actions {
+    display:flex;
+    flex-wrap:wrap;
+    gap:5px;
+}
+
+.workflow-status {
+    display:inline-flex;
+    padding:5px 9px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:800;
+    white-space:nowrap;
+}
+
+.workflow-pending {background:#fff6df;color:#9a6700}
+.workflow-treatment {background:#e8f4fc;color:#0879bd}
+.workflow-dic {background:#fff0f0;color:#c62828}
+.workflow-excluded {background:#f1f5f9;color:#64748b}
+.workflow-validated {background:#e5f7ef;color:#087d52}
+.workflow-transmitted {background:#e8eaff;color:#5145a5}
+
+#medicalModal .field textarea {
+    min-height:85px;
+}
+
+#medicalModal .field select {
+    min-height:43px;
+}
+
+
+/* ==========================================
+   FILTRES EXCEL - TABLEAU DÉTAILLÉ
+========================================== */
+
+#detailsBodyTable thead th {
+    position: relative;
+    white-space: nowrap;
+}
+
+.excel-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    margin-left: 6px;
+    border: 1px solid #dce5ef;
+    border-radius: 6px;
+    background: #fff;
+    color: #64748b;
+    cursor: pointer;
+    vertical-align: middle;
+    transition: .2s;
+}
+
+.excel-filter-btn:hover,
+.excel-filter-btn.active {
+    color: #0879bd;
+    background: #e8f4fc;
+    border-color: #0879bd;
+}
+
+.excel-filter-btn i {
+    font-size: 15px;
+}
+
+.excel-filter-btn.filtered {
+    color: white;
+    background: #0879bd;
+    border-color: #0879bd;
+}
+
+/* Menu déroulant */
+
+.excel-filter-menu {
+    position: fixed;
+    z-index: 120000;
+    width: 270px;
+    max-height: 420px;
+    display: none;
+    flex-direction: column;
+    background: white;
+    border: 1px solid #dce5ef;
+    border-radius: 11px;
+    box-shadow: 0 12px 35px #10233825;
+    overflow: hidden;
+}
+
+.excel-filter-menu.show {
+    display: flex;
+}
+
+.excel-filter-header {
+    padding: 12px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.excel-filter-header strong {
+    display: block;
+    color: #183451;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.excel-filter-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 11px;
+    border: 1px solid #dce5ef;
+    border-radius: 7px;
+    outline: none;
+    font-size: 12px;
+}
+
+.excel-filter-search:focus {
+    border-color: #0879bd;
+    box-shadow: 0 0 0 3px #0879bd12;
+}
+
+.excel-filter-sort {
+    display: flex;
+    gap: 7px;
+    padding: 10px 12px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.excel-filter-sort button {
+    flex: 1;
+    padding: 8px 5px;
+    border: 1px solid #dce5ef;
+    border-radius: 7px;
+    background: #f8fafc;
+    color: #526579;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.excel-filter-sort button:hover {
+    background: #e8f4fc;
+    color: #0879bd;
+}
+
+.excel-filter-options {
+    padding: 8px 12px;
+    overflow-y: auto;
+    max-height: 190px;
+}
+
+.excel-filter-option {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 3px;
+    color: #334155;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.excel-filter-option:hover {
+    background: #f5f9fd;
+}
+
+.excel-filter-option input {
+    accent-color: #0879bd;
+    cursor: pointer;
+}
+
+.excel-filter-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 12px;
+    border-top: 1px solid #edf1f5;
+    background: #fbfdff;
+}
+
+.excel-filter-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.excel-filter-clear {
+    color: #64748b;
+    background: #f1f5f9;
+}
+
+.excel-filter-apply {
+    color: white;
+    background: #0879bd;
+}
+
+.excel-filter-apply:hover {
+    background: #07538a;
+}
+
+.excel-filter-empty {
+    padding: 15px 5px;
+    color: #94a3b8;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ==========================================
+   MODAL DETAILS - AFFICHAGE PLEIN ÉCRAN
+   Hauteur automatique sans scroll général
+========================================== */
+
+#detailsModal {
+    padding: 0;
+    align-items: stretch;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Conteneur principal */
+#detailsModal .modal.wide {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+    margin: 0;
+    border-radius: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+/* En-tête toujours visible */
+#detailsModal .modal-head {
+    flex: 0 0 auto;
+    min-height: 65px;
+    box-sizing: border-box;
+}
+
+/* Corps : prend automatiquement l'espace restant */
+#detailsModal .modal-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 15px 22px;
+}
+
+/* Informations du dossier */
+#detailsModal .details-meta {
+    flex: 0 0 auto;
+    margin-bottom: 12px;
+}
+
+/* Barre de recherche et insertion */
+#detailsModal .details-toolbar {
+    flex: 0 0 auto;
+    margin-bottom: 12px;
+}
+
+/* Zone du tableau */
+#detailsModal .table-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    overflow: auto;
+    border: 1px solid #e5ebf2;
+    border-radius: 10px;
+}
+
+/* Tableau */
+#detailsModal #detailsBodyTable {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* En-tête du tableau fixe */
+#detailsModal #detailsBodyTable thead {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #f6f9fc;
+}
+
+/* Pied du modal toujours visible */
+#detailsModal .modal-foot {
+    flex: 0 0 auto;
+    min-height: 65px;
+    box-sizing: border-box;
+    background: white;
+}
+
+/* Responsive */
+@media(max-width: 650px) {
+    #detailsModal .modal-body {
+        padding: 12px;
+    }
+
+    #detailsModal .modal-head,
+    #detailsModal .modal-foot {
+        padding: 12px;
+    }
+}

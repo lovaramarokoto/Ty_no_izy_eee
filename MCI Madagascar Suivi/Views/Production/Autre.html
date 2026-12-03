@@ -1,0 +1,2318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Boxicons -->
+	<link rel='stylesheet' href='../../boxicons/specimen_files/css/boxicons.min.css' >
+    <link rel="stylesheet" href="../../Include/css2.css">
+	<!-- My CSS -->
+	<link rel="stylesheet" href="../../Include/style.css">
+	
+
+	<title>MCI Care | Mada</title>
+</head>
+<body>
+
+
+	<!-- SIDEBAR -->
+	<section id="sidebar">
+		
+
+<a href="#" class="brand">
+    <img
+        src="../../img/logo.png"
+        class="brand-logo"
+        alt="Logo MCI Care"
+    >
+
+    <div class="brand-collaboration">
+        <img
+            src="../../img/Esprit d’équipe et collaboration.png"
+            alt="Esprit d’équipe et collaboration"
+            class="collaboration-img"
+        >
+    </div>
+</a>
+<style>
+	
+/* ========================================
+   IDENTITE VISUELLE - SIDEBAR MCI CARE
+======================================== */
+
+#sidebar .brand {
+    width: 98%;
+
+    height: 115px;
+    min-height: 115px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+border-radius: 14px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f0f7ff 100%
+    );
+
+    border-bottom: 1px solid rgba(60, 145, 230, 0.15);
+}
+
+/* Logo à gauche */
+#sidebar .brand .brand-logo {
+    display: block;
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+/* Espace de collaboration à droite */
+#sidebar .brand .brand-collaboration {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 91px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 5px;
+
+    background: linear-gradient(
+        145deg,
+        #e8f3ff,
+        #ffffff 55%,
+        #d9ecff
+    );
+
+    border: 1px solid rgba(60, 145, 230, 0.25);
+
+    box-shadow:
+        0 4px 12px rgba(35, 94, 160, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    transition: all 0.3s ease;
+}
+
+/* Image : utilise tout l'espace disponible */
+#sidebar .brand .collaboration-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+
+    margin: 0;
+    border-radius: 9px;
+
+    transition: transform 0.35s ease;
+}
+
+/* Effet au survol */
+#sidebar .brand:hover .brand-logo {
+    transform: scale(1.06);
+}
+
+#sidebar .brand:hover .brand-collaboration {
+    border-color: #3c91e6;
+
+    box-shadow:
+        0 6px 18px rgba(60, 145, 230, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+#sidebar .brand:hover .collaboration-img {
+    transform: scale(1.04);
+}
+
+/* Sidebar réduite */
+#sidebar.hide .brand {
+    width: 60px;
+    min-height: 70px;
+    height: 70px;
+    /* padding: 8px 5px; */
+    justify-content: center;
+}
+
+#sidebar.hide .brand .brand-logo {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+}
+
+#sidebar.hide .brand .brand-collaboration {
+    display: none;
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    #sidebar .brand *,
+    #sidebar .brand *::before,
+    #sidebar .brand *::after {
+        transition: none !important;
+    }
+}
+
+</style>
+
+		<ul class="side-menu top">
+			
+			
+<li class="sla-menu active">
+    <a href="#" class="sla-toggle">
+        <i class="bx bx-briefcase"></i>
+        <span class="text">Espace de Travail</span>
+        <!-- <i class="bx bx-chevron-down sla-arrow"></i> -->
+    </a>
+
+    <ul class="sla-options">
+        <li >
+            <a href="Production_carte.html" data-value="reception" title="Création Carte" style="color: black;">
+                <i class="bx bx-credit-card"></i>
+                <span>Création carte</span>
+            </a>
+        </li>
+        <li>
+            <a href="Insertion-Suppression.html" data-value="medecin-conseil" title="Insertion/Suppression Client" style="color: black;">
+                <i class="bx bx-plus-circle"></i>
+                <span>Insertion/Suppression Client</span>
+            </a>
+        </li>
+        <!-- <li>
+            <a href="#" data-value="charge-sinistre" title="Communiquer" style="color: black;">
+                <i class="bx bx-envelope"></i>
+                <span>Communiquer</span>
+            </a>
+        </li> -->
+        <li >
+            <a href="Renouvellement-resiliation.html" data-value="sinistre" title="Renouvellement/Résiliation Contrat" style="color: black;" >
+                <i class="bx bx-file"></i>
+                <span>Renouvellement/Résiliation Contrat</span>
+            </a>
+        </li>
+        <li class="active">
+            <a href="#" data-value="prod" title="Autres Tâche(s)">
+                <i class="bx bx-grid"></i>
+                <span>Autres</span>
+            </a>
+        </li>
+      
+    </ul>
+</li>
+
+
+<style>
+	
+/* ===== MENU SLA ===== */
+#sidebar .sla-menu {
+    position: relative;
+}
+
+/* Élément principal */
+/* #sidebar .sla-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+} */
+
+#sidebar .sla-toggle .text {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+#sidebar .sla-arrow {
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+/* Rotation de la flèche */
+#sidebar .sla-menu.open .sla-arrow {
+    transform: rotate(180deg);
+}
+
+/* Liste déroulante */
+#sidebar .sla-options {
+    display: none;
+    list-style: none;
+    margin: 8px 10px 10px 42px;
+    padding: 6px;
+    background: var(--light);
+    border: 1px solid rgba(128, 128, 128, 0.16);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Ouverture du menu */
+#sidebar .sla-menu.open .sla-options {
+    display: block;
+}
+
+/* Options */
+#sidebar .sla-options li {
+    margin: 2px 0;
+}
+
+#sidebar .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--dark);
+    font-family: var(--lato);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+        
+}
+
+/* Icônes des options */
+#sidebar .sla-options li a i {
+    font-size: 17px;
+    min-width: 18px;
+    color: #64748b;
+    transition: color 0.2s ease;
+}
+
+/* Survol */
+#sidebar .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+    transform: translateX(3px);
+}
+
+#sidebar .sla-options li a:hover i {
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+#sidebar .sla-options li a.active i {
+    color: #2563eb;
+}
+
+/* Animation */
+@keyframes slaFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sidebar réduite */
+#sidebar.hide .sla-menu {
+    position: relative;
+}
+
+/* Icône SLA cliquable */
+#sidebar.hide .sla-menu > .sla-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Masquer uniquement le texte du menu */
+#sidebar.hide .sla-menu > .sla-toggle .text,
+#sidebar.hide .sla-menu > .sla-toggle .sla-arrow {
+    display: none;
+}
+
+/* Icône principale */
+#sidebar.hide .sla-menu > .sla-toggle > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    min-width: 24px;
+}
+
+/* Panneau flottant fermé par défaut */
+#sidebar.hide .sla-menu > .sla-options {
+    display: none;
+    position: fixed;
+
+    /* Position calculée par JavaScript */
+    top: 100px;
+    left: 85px;
+
+    width: 355px;
+    max-width: calc(100vw - 100px);
+    max-height: calc(100vh - 30px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+
+    background: var(--light, #ffffff);
+    border: 1px solid rgba(128, 128, 128, 0.18);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+
+    z-index: 99999;
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Affichage lorsque l'on clique sur l'icône */
+#sidebar.hide .sla-menu.open > .sla-options {
+    display: block;
+}
+
+/* Options lisibles */
+#sidebar.hide .sla-options li {
+    display: block;
+    margin: 2px 0;
+}
+
+#sidebar.hide .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    color: var(--dark, #263445);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Icônes des options toujours visibles */
+#sidebar.hide .sla-options li a i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 20px;
+    font-size: 18px;
+}
+
+/* Texte des options */
+#sidebar.hide .sla-options li a span {
+    display: inline;
+    white-space: normal;
+}
+
+/* Hover */
+#sidebar.hide .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar.hide .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+</style>
+<script>
+	
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const sidebar = document.querySelector("#sidebar");
+    const slaMenu = sidebar?.querySelector(".sla-menu");
+    const slaToggle = slaMenu?.querySelector(".sla-toggle");
+    const slaOptions = slaMenu?.querySelector(".sla-options");
+
+    if (!sidebar || !slaMenu || !slaToggle || !slaOptions) return;
+
+    slaToggle.setAttribute("role", "button");
+    slaToggle.setAttribute("tabindex", "0");
+    slaToggle.setAttribute("aria-expanded", "false");
+
+    // Positionner le panneau selon la position réelle de l'icône
+    function positionSlaOptions() {
+        if (!sidebar.classList.contains("hide")) return;
+        if (!slaMenu.classList.contains("open")) return;
+
+        const iconRect = slaToggle.getBoundingClientRect();
+        const panelWidth = slaOptions.offsetWidth;
+        const panelHeight = slaOptions.offsetHeight;
+
+        const gap = 10;
+        const margin = 12;
+
+        // À droite de la sidebar
+        let left = sidebar.getBoundingClientRect().right + gap;
+
+        // Empêcher le panneau de dépasser à droite
+        if (left + panelWidth > window.innerWidth - margin) {
+            left = window.innerWidth - panelWidth - margin;
+        }
+
+        // Aligner le haut du panneau avec l'icône
+        let top = iconRect.top;
+
+        // Garder le panneau entièrement visible verticalement
+        if (top + panelHeight > window.innerHeight - margin) {
+            top = window.innerHeight - panelHeight - margin;
+        }
+
+        top = Math.max(margin, top);
+
+        slaOptions.style.left = `${Math.max(margin, left)}px`;
+        slaOptions.style.top = `${top}px`;
+    }
+
+    function closeSlaMenu() {
+        slaMenu.classList.remove("open");
+        slaToggle.setAttribute("aria-expanded", "false");
+    }
+
+    function toggleSlaMenu() {
+        const isOpening = !slaMenu.classList.contains("open");
+
+        // Fermer les autres menus SLA éventuels
+        document.querySelectorAll("#sidebar .sla-menu.open")
+            .forEach(function (menu) {
+                menu.classList.remove("open");
+                menu.querySelector(".sla-toggle")
+                    ?.setAttribute("aria-expanded", "false");
+            });
+
+        if (isOpening) {
+            slaMenu.classList.add("open");
+            slaToggle.setAttribute("aria-expanded", "true");
+
+            // Mesurer le panneau une fois affiché
+            requestAnimationFrame(positionSlaOptions);
+        }
+    }
+
+    // Clic sur l'icône SLA
+    slaToggle.addEventListener("click", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleSlaMenu();
+    });
+
+    // Accessibilité clavier
+    slaToggle.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            toggleSlaMenu();
+        }
+
+        if (event.key === "Escape") {
+            closeSlaMenu();
+        }
+    });
+
+    // Sélection d'un service
+   
+slaOptions.querySelectorAll("a[data-value]")
+    .forEach(function (option) {
+
+        option.addEventListener("click", function (event) {
+
+            const href = this.getAttribute("href");
+
+            // Si le lien mène vers une vraie page,
+            // laisser le navigateur effectuer la navigation.
+            if (href && href !== "#") {
+                return;
+            }
+
+            // Pour les options sans navigation
+            event.preventDefault();
+            event.stopPropagation();
+
+            slaOptions.querySelectorAll("a[data-value]")
+                .forEach(function (item) {
+                    item.classList.remove("active");
+                });
+
+            this.classList.add("active");
+
+            const selectedValue = this.dataset.value;
+
+            console.log("Option sélectionnée :", selectedValue);
+
+            closeSlaMenu();
+        });
+    });
+
+    // Fermer en cliquant en dehors
+    document.addEventListener("click", function (event) {
+        if (!slaMenu.contains(event.target)) {
+            closeSlaMenu();
+        }
+    });
+
+    // Repositionner si la fenêtre change de taille
+    window.addEventListener("resize", positionSlaOptions);
+
+    // Repositionner pendant le défilement
+    window.addEventListener("scroll", positionSlaOptions, true);
+
+    // Fermer le panneau lorsque la sidebar est rouverte
+    const observer = new MutationObserver(function () {
+        if (!sidebar.classList.contains("hide")) {
+            closeSlaMenu();
+        } else if (slaMenu.classList.contains("open")) {
+            requestAnimationFrame(positionSlaOptions);
+        }
+    });
+
+    observer.observe(sidebar, {
+        attributes: true,
+        attributeFilter: ["class"]
+    });
+});
+
+
+</script>
+			<li>
+				<a href="#">
+				<i class="bx bx-folder"></i>
+					<span class="text">Dossier à Problème</span>
+				</a>
+			</li>
+
+            <li>
+				<a href="#">
+				<i class="bx bx-trending-up"></i>
+					<span class="text">Mon SLA</span>
+				</a>
+			</li>
+			<li>
+				<a href="#">
+					<i class="bx bx-history"></i>
+					<span class="text">Historiques</span>
+				</a>
+			</li>
+			<!-- <li>
+				<a href="#">
+					<i class='bx bxs-group' ></i>
+					<span class="text">Team</span>
+				</a>
+			</li> -->
+		</ul>
+		
+	</section>
+	<!-- SIDEBAR -->
+
+
+
+	<!-- CONTENT -->
+	<section id="content">
+		<!-- NAVBAR -->
+		<nav>
+			<i class="bx bx-menu"></i>
+			
+			<a href="#" class="nav-link"><h3>Production</h3></a>
+			<form action="#">
+				<div class="form-input">
+					<!-- <input type="search" placeholder="Search...">
+					<button type="submit" class="search-btn"><i class='bx bx-search' ></i></button> -->
+				</div>
+			</form>
+			<!-- <input type="checkbox" id="switch-mode" hidden>
+			<label for="switch-mode" class="switch-mode"></label> -->
+			
+			<a href="#" class="profile">
+				<img src="../../img/avatar.jpg">
+			</a>
+			<label for="#">Ny Avo</label>
+			<i class="bx bx-wifi" style="color: #22c55e;"></i>
+			<a href="#" class="notification">
+				<i class='bx bxs-bell' ></i>
+				<span class="num">8</span>
+			</a>
+			
+
+<button type="button" class="options-btn" title="Plus d'options">
+    <i class="bx bx-dots-horizontal-rounded"></i>
+</button>
+<style>
+	
+/* Bouton options */
+.options-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    background: transparent;
+    color: #64748b;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Survol */
+.options-btn:hover {
+    background: #eaf2fc;
+    color: #3c91e6;
+    border-color: #d5e6fa;
+    box-shadow: 0 4px 12px rgba(60, 145, 230, 0.12);
+    transform: translateY(-2px);
+}
+
+/* Clic */
+.options-btn:active {
+    transform: scale(0.94);
+}
+
+/* Accessibilité clavier */
+.options-btn:focus-visible {
+    outline: 2px solid #3c91e6;
+    outline-offset: 3px;
+}
+
+</style>
+
+		</nav>
+		<!-- NAVBAR -->
+
+		<!-- MAIN -->
+	
+<main>
+
+    <div class="client-page">
+
+        <!-- EN-TÊTE -->
+        <div class="client-heading">
+            <div class="client-heading-icon">
+                <i class="bx bx-grid"></i>
+            </div>
+
+            <div>
+                <h1>Autres Tâches</h1>
+            </div>
+        </div>
+
+        <!-- CONTENU PRINCIPAL -->
+        <section class="client-content">
+
+            <div class="client-content-header">
+                <div>
+                    <h2>Liste de mes tâches supplémentaires</h2>
+                </div>
+
+                <div class="client-header-actions">
+                    <button type="button"
+                            class="client-btn client-btn-add"
+                            id="btnAjout">
+                        <i class="bx bx-plus"></i>
+                        Insertion
+                    </button>
+                </div>
+            </div>
+
+            <!-- FORMULAIRE DE RECHERCHE -->
+            <form id="taskSearchForm" class="client-search">
+
+                <div class="client-field">
+                    <label for="searchDescription">
+                        Mot-clé de la description
+                    </label>
+
+                    <div class="client-input-wrapper">
+                        <i class="bx bx-search"></i>
+
+                        <input type="text"
+                               id="searchDescription"
+                               placeholder="Rechercher une tâche...">
+                    </div>
+                </div>
+
+                <div class="client-field">
+                    <label for="searchDate">
+                        Date d'insertion
+                    </label>
+
+                    <div class="client-input-wrapper">
+                        <i class="bx bx-calendar"></i>
+
+                        <input type="date"
+                               id="searchDate">
+                    </div>
+                </div>
+
+                <button type="button"
+                        class="client-btn client-btn-search"
+                        id="btnReset">
+                    <i class="bx bx-refresh"></i>
+                    Réinitialiser
+                </button>
+
+            </form>
+
+            <!-- TABLEAU -->
+            <div class="client-table-container">
+
+                <table class="client-table">
+
+                    <thead>
+                        <tr>
+                            <th>Description de la tâche</th>
+                            <th>Date d'insertion</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="taskTableBody">
+                        <!-- Généré par JavaScript -->
+                    </tbody>
+
+                </table>
+
+                <div class="client-empty" id="emptyMessage">
+                    <i class="bx bx-folder-open"></i>
+
+                    <strong>Aucune tâche trouvée</strong>
+
+                    <span>
+                        Insérez une nouvelle tâche supplémentaire.
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="client-table-footer">
+                <span id="resultCount">0 tâche(s)</span>
+                <span>Gestion des tâches supplémentaires MCI Care</span>
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- MODALE INSERTION / MODIFICATION -->
+    <div class="client-modal-overlay" id="clientModal">
+
+        <div class="client-modal">
+
+            <div class="client-modal-header">
+
+                <div>
+                    <h2 id="modalTitle">Insérer une tâche</h2>
+
+                    <p>
+                        Veuillez renseigner les informations de la tâche.
+                    </p>
+                </div>
+
+                <button type="button"
+                        class="client-modal-close"
+                        id="closeModal">
+
+                    <i class="bx bx-x"></i>
+
+                </button>
+
+            </div>
+
+            <form id="taskForm">
+
+                <input type="hidden" id="taskId">
+
+                <div class="client-modal-body">
+
+                    <div class="client-form-group"
+                         style="grid-column: 1 / -1;">
+
+                        <label for="taskDescription">
+                            Description de la tâche *
+                        </label>
+
+                        <textarea id="taskDescription"
+                                  rows="5"
+                                  placeholder="Décrivez votre tâche supplémentaire..."
+                                  required></textarea>
+
+                    </div>
+
+                    <div class="client-form-group"
+                         style="grid-column: 1 / -1;">
+
+                        <label for="taskDate">
+                            Date d'insertion *
+                        </label>
+
+                        <input type="date"
+                               id="taskDate"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <div class="client-modal-footer">
+
+                    <button type="button"
+                            class="client-btn client-btn-cancel"
+                            id="cancelModal">
+                        Annuler
+                    </button>
+
+                    <button type="submit"
+                            class="client-btn client-btn-add">
+
+                        <i class="bx bx-check"></i>
+                        Enregistrer
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- NOTIFICATION -->
+    <div class="client-toast" id="clientToast">
+
+        <i class="bx bx-check-circle"></i>
+
+        <span id="toastMessage">
+            Opération réussie.
+        </span>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="mci-footer">
+
+        <div class="mci-footer-line"></div>
+
+        <div class="mci-footer-content">
+
+            <span class="footer-copyright">
+                <i class="bx bx-copyright"></i>
+                <span id="footerYear"></span>
+                MCI Care Madagascar
+            </span>
+
+            <span class="footer-author">
+                Réalisé par
+
+                <strong>
+                    <i class="bx bx-code-alt"></i>
+                    Lova Ramarokoto
+                </strong>
+            </span>
+
+        </div>
+
+    </footer>
+
+</main>
+
+
+<style>
+    /* =====================================
+   PAGE INSERTION / SUPPRESSION CLIENT
+===================================== */
+
+.client-page {
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+    color: #172b4d;
+}
+
+/* EN-TÊTE */
+
+.client-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.client-heading-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: #e0f2fe;
+    color: #0879bd;
+    font-size: 28px;
+}
+
+.client-heading h1 {
+    margin: 0 0 5px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.client-heading p {
+    margin: 0;
+    color: #8a97aa;
+    font-size: 13px;
+}
+
+/* STATISTIQUES */
+
+.client-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.client-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e5eaf1;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(23, 43, 77, 0.04);
+}
+
+.client-stat-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 24px;
+}
+
+.client-stat-icon.blue {
+    background: #e0f2fe;
+    color: #0879bd;
+}
+
+.client-stat-icon.green {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.client-stat-icon.orange {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.client-stat-card span {
+    display: block;
+    color: #8a97aa;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.client-stat-card strong {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+/* CARTE PRINCIPALE */
+
+.client-content {
+    background: #fff;
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+    padding: 23px;
+    box-shadow: 0 3px 12px rgba(23, 43, 77, 0.04);
+}
+
+.client-content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.client-content-header h2 {
+    font-size: 18px;
+    margin: 0 0 6px;
+    font-weight: 700;
+}
+
+.client-content-header p {
+    margin: 0;
+    color: #8a97aa;
+    font-size: 12px;
+}
+
+.client-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* BOUTONS */
+
+.client-btn {
+    border: none;
+    outline: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 11px 17px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+    white-space: nowrap;
+}
+
+.client-btn i {
+    font-size: 17px;
+}
+
+.client-btn-add {
+    background: #06a74e;
+    color: #fff;
+}
+
+.client-btn-add:hover {
+    background: #067722;
+    transform: translateY(-1px);
+}
+
+.client-btn-delete {
+    background: #fff1f2;
+    color: #dc3545;
+    border: 1px solid #fecdd3;
+}
+
+.client-btn-delete:hover {
+    background: #dc3545;
+    color: #fff;
+}
+
+.client-btn-search {
+    background: #e0f2fe;
+    color: #0879bd;
+    align-self: flex-end;
+}
+
+.client-btn-search:hover {
+    background: #0879bd;
+    color: #fff;
+}
+
+.client-btn-cancel {
+    background: #f1f5f9;
+    color: #526179;
+}
+
+/* RECHERCHE */
+
+.client-search {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    padding: 17px;
+    margin-bottom: 22px;
+    background: #f8fafc;
+    border: 1px solid #e5eaf1;
+    border-radius: 10px;
+}
+
+.client-field {
+    flex: 1;
+    min-width: 180px;
+}
+
+.client-field label,
+.client-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #526179;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.client-input-wrapper {
+    position: relative;
+}
+
+.client-input-wrapper i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8a97aa;
+    font-size: 18px;
+}
+
+.client-input-wrapper input {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px 0 38px;
+    box-sizing: border-box;
+    border: 1px solid #e5eaf1;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #172b4d;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.client-input-wrapper input:focus,
+.client-form-group input:focus {
+    border-color: #0879bd;
+    box-shadow: 0 0 0 3px rgba(8, 121, 189, 0.10);
+}
+
+/* TABLEAU */
+
+.client-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.client-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.client-table thead {
+    background: #f1f7fb;
+}
+
+.client-table th {
+    padding: 15px 13px;
+    /* text-align: center; */
+    color: #526179;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+.client-table td {
+    padding: 14px 13px;
+    border-bottom: 1px solid #edf0f5;
+    color: #526179;
+    font-size: 13px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.client-table tbody tr {
+    transition: background 0.2s;
+}
+
+.client-table tbody tr:hover {
+    background: #f8fbfe;
+}
+
+.client-table input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0879bd;
+    cursor: pointer;
+}
+
+.client-company {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #172b4d;
+    font-weight: 600;
+}
+
+.client-company-icon {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #e0f2fe;
+    color: #0879bd;
+    font-size: 18px;
+}
+
+.client-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 35px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #e0f2fe;
+    color: #0879bd;
+    font-weight: 700;
+}
+
+.client-mail {
+    color: #0879bd;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.client-mail:hover {
+    text-decoration: underline;
+}
+
+.client-date {
+    white-space: nowrap;
+    color: #64748b;
+}
+
+/* ACTIONS */
+
+.client-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.client-action-btn {
+    width: 33px;
+    height: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.2s;
+}
+
+.client-edit {
+    background: #e0f2fe;
+    color: #0879bd;
+}
+
+.client-edit:hover {
+    background: #0879bd;
+    color: #fff;
+}
+
+.client-delete {
+    background: #fff1f2;
+    color: #dc3545;
+}
+
+.client-delete:hover {
+    background: #dc3545;
+    color: #fff;
+}
+
+/* AUCUN RÉSULTAT */
+
+.client-empty {
+    display: none;
+    padding: 45px 15px;
+    text-align: center;
+    color: #8a97aa;
+}
+
+.client-empty i {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 40px;
+    color: #94a3b8;
+}
+
+.client-empty strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #526179;
+    font-size: 14px;
+}
+
+.client-empty span {
+    font-size: 12px;
+}
+
+.client-table-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 16px;
+    color: #8a97aa;
+    font-size: 11px;
+}
+
+/* MODALE */
+
+.client-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.client-modal-overlay.show {
+    display: flex;
+}
+
+.client-modal {
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.18);
+    animation: clientModalIn 0.25s ease;
+}
+
+@keyframes clientModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.client-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 23px;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.client-modal-header h2 {
+    margin: 0 0 5px;
+    color: #172b4d;
+    font-size: 18px;
+}
+
+.client-modal-header p {
+    margin: 0;
+    color: #8a97aa;
+    font-size: 12px;
+}
+
+.client-modal-close {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: #526179;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.client-modal-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+    padding: 23px;
+}
+
+.client-form-group input {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    box-sizing: border-box;
+    border: 1px solid #e5eaf1;
+    border-radius: 8px;
+    outline: none;
+    color: #172b4d;
+    font-size: 13px;
+}
+
+.client-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 23px;
+    border-top: 1px solid #e5eaf1;
+}
+
+/* TOAST */
+
+/* NOTIFICATION TOAST */
+
+.client-toast {
+    position: fixed;
+    z-index: 999999;
+    top: 25px;
+    right: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-width: 280px;
+    max-width: calc(100vw - 40px);
+
+    padding: 15px 20px;
+
+    border-radius: 10px;
+
+    background: #15803d;
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-15px);
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease;
+}
+
+.client-toast.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.client-toast i {
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .client-toast {
+        left: 15px;
+        right: 15px;
+        top: 15px;
+        min-width: 0;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .client-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .client-search {
+        flex-wrap: wrap;
+    }
+
+    .client-field {
+        min-width: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .client-page {
+        padding: 15px;
+    }
+
+    .client-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .client-content {
+        padding: 15px;
+    }
+
+    .client-content-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .client-header-actions {
+        width: 100%;
+    }
+
+    .client-header-actions .client-btn {
+        flex: 1;
+    }
+
+    .client-search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .client-field {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .client-btn-search {
+        align-self: stretch;
+    }
+
+    .client-modal-body {
+        grid-template-columns: 1fr;
+    }
+
+    .client-table-footer {
+        flex-direction: column;
+    }
+
+    .client-toast {
+        left: 15px;
+        right: 15px;
+        top: 15px;
+    }
+}
+/* STATUT DANS LE TABLEAU */
+
+.client-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.client-status.insertion {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.client-status.suppression {
+    background: #fff1f2;
+    color: #dc3545;
+}
+
+.client-status::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+
+/* =========================================
+   GESTION DES TACHES SUPPLEMENTAIRES
+========================================= */
+
+/* Description dans le tableau */
+
+.task-description {
+    display: block;
+    max-width: 650px;
+    text-align: left;
+    line-height: 1.7;
+    color: #526179;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* Date */
+
+.client-date {
+    white-space: nowrap;
+    color: #64748b;
+}
+
+/* Actions */
+
+.client-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Zone description dans la modale */
+
+.client-form-group textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 12px;
+    box-sizing: border-box;
+
+    border: 1px solid #e5eaf1;
+    border-radius: 8px;
+
+    outline: none;
+    resize: vertical;
+
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.6;
+
+    color: #172b4d;
+
+    transition: 0.2s;
+}
+
+.client-form-group textarea:focus {
+    border-color: #0879bd;
+    box-shadow: 0 0 0 3px rgba(8, 121, 189, 0.10);
+}
+
+/* Survol du tableau */
+
+.client-table tbody tr:hover .task-description {
+    color: #0879bd;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .task-description {
+        max-width: 100%;
+    }
+
+}
+
+</style>
+<script>
+   
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    "use strict";
+
+    // ==========================================
+    // 1. CONFIGURATION
+    // ==========================================
+
+    const STORAGE_KEY = "mci_care_taches_supplementaires_v1";
+
+    const tableBody = document.getElementById("taskTableBody");
+    const modal = document.getElementById("clientModal");
+    const form = document.getElementById("taskForm");
+
+    const taskId = document.getElementById("taskId");
+    const taskDescription = document.getElementById("taskDescription");
+    const taskDate = document.getElementById("taskDate");
+
+    const searchDescription = document.getElementById("searchDescription");
+    const searchDate = document.getElementById("searchDate");
+
+    const btnAjout = document.getElementById("btnAjout");
+    const btnReset = document.getElementById("btnReset");
+
+    const emptyMessage = document.getElementById("emptyMessage");
+    const resultCount = document.getElementById("resultCount");
+
+    const toast = document.getElementById("clientToast");
+    const toastMessage = document.getElementById("toastMessage");
+
+    const modalTitle = document.getElementById("modalTitle");
+
+    let tasks = [];
+    let toastTimer = null;
+
+    if (!tableBody || !modal || !form) {
+        console.error("Éléments HTML essentiels introuvables.");
+        return;
+    }
+
+
+    // ==========================================
+    // 2. CHARGEMENT DES DONNÉES
+    // ==========================================
+
+    function loadTasks() {
+
+        try {
+
+            const savedTasks = localStorage.getItem(STORAGE_KEY);
+
+            tasks = savedTasks ? JSON.parse(savedTasks) : [];
+
+            if (!Array.isArray(tasks)) {
+                tasks = [];
+            }
+
+        } catch (error) {
+
+            console.error("Erreur de chargement :", error);
+
+            tasks = [];
+
+            showToast(
+                "Impossible de charger les données.",
+                true
+            );
+        }
+    }
+
+
+    // ==========================================
+    // 3. SAUVEGARDE
+    // ==========================================
+
+    function saveTasks() {
+
+        try {
+
+            localStorage.setItem(
+                STORAGE_KEY,
+                JSON.stringify(tasks)
+            );
+
+            return true;
+
+        } catch (error) {
+
+            console.error("Erreur de sauvegarde :", error);
+
+            showToast(
+                "Impossible de sauvegarder les données.",
+                true
+            );
+
+            return false;
+        }
+    }
+
+
+    // ==========================================
+    // 4. SECURISATION HTML
+    // ==========================================
+
+    function escapeHTML(value) {
+
+        return String(value ?? "").replace(/[&<>"']/g, character => {
+
+            const entities = {
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#039;"
+            };
+
+            return entities[character];
+        });
+    }
+
+
+    // ==========================================
+    // 5. NOTIFICATION TOAST
+    // ==========================================
+
+    function showToast(message, isError = false) {
+
+        if (!toast || !toastMessage) return;
+
+        const toastIcon = toast.querySelector("i");
+
+        toastMessage.textContent = message;
+
+        toast.style.backgroundColor = isError
+            ? "#dc3545"
+            : "#15803d";
+
+        if (toastIcon) {
+
+            toastIcon.className = isError
+                ? "bx bx-error-circle"
+                : "bx bx-check-circle";
+        }
+
+        clearTimeout(toastTimer);
+
+        toast.classList.remove("show");
+
+        void toast.offsetWidth;
+
+        toast.classList.add("show");
+
+        toastTimer = setTimeout(function () {
+
+            toast.classList.remove("show");
+
+        }, 3500);
+    }
+
+
+    // ==========================================
+    // 6. FORMATAGE DE LA DATE
+    // ==========================================
+
+    function formatDate(date) {
+
+        if (!date) return "";
+
+        const parts = date.split("-");
+
+        if (parts.length !== 3) return date;
+
+        return `${parts[2]}/${parts[1]}/${parts[0]}`;
+    }
+
+
+    // ==========================================
+    // 7. AFFICHAGE DU TABLEAU
+    // ==========================================
+
+    function renderTable() {
+
+        const descriptionQuery = searchDescription
+            ? searchDescription.value.trim().toLowerCase()
+            : "";
+
+        const dateQuery = searchDate
+            ? searchDate.value
+            : "";
+
+        const filteredTasks = tasks.filter(task => {
+
+            const description = String(
+                task.description || ""
+            ).toLowerCase();
+
+            const matchesDescription =
+                description.includes(descriptionQuery);
+
+            const matchesDate =
+                !dateQuery || task.date === dateQuery;
+
+            return matchesDescription && matchesDate;
+        });
+
+        tableBody.innerHTML = "";
+
+        // Affichage du message vide
+
+        if (emptyMessage) {
+
+            emptyMessage.style.display =
+                filteredTasks.length === 0 ? "block" : "none";
+        }
+
+        // Nombre de résultats
+
+        if (resultCount) {
+
+            resultCount.textContent =
+                `${filteredTasks.length} tâche(s)`;
+        }
+
+        // Génération des lignes
+
+        filteredTasks.forEach(task => {
+
+            const row = document.createElement("tr");
+
+            const safeId = escapeHTML(task.id);
+
+            const safeDescription = escapeHTML(
+                task.description
+            );
+
+            const safeDate = escapeHTML(
+                formatDate(task.date)
+            );
+
+            row.innerHTML = `
+
+                <td>
+                    <div class="task-description">
+                        ${safeDescription}
+                    </div>
+                </td>
+
+                <td>
+                    <span class="client-date">
+                        ${safeDate}
+                    </span>
+                </td>
+
+                <td>
+
+                    <div class="client-actions">
+
+                        <button
+                            type="button"
+                            class="client-action-btn client-edit"
+                            data-action="edit"
+                            data-id="${safeId}"
+                            title="Modifier">
+
+                            <i class="bx bx-edit"></i>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="client-action-btn client-delete"
+                            data-action="delete"
+                            data-id="${safeId}"
+                            title="Supprimer">
+
+                            <i class="bx bx-trash"></i>
+
+                        </button>
+
+                    </div>
+
+                </td>
+
+            `;
+
+            tableBody.appendChild(row);
+        });
+    }
+
+
+    // ==========================================
+    // 8. OUVERTURE DE LA MODALE
+    // ==========================================
+
+    function openModal(task = null) {
+
+        form.reset();
+
+        taskId.value = task ? task.id : "";
+
+        modalTitle.textContent = task
+            ? "Modifier une tâche"
+            : "Insérer une nouvelle tâche";
+
+        taskDescription.value = task
+            ? task.description
+            : "";
+
+        taskDate.value = task
+            ? task.date
+            : new Date().toLocaleDateString("en-CA");
+
+        modal.classList.add("show");
+
+        setTimeout(function () {
+
+            taskDescription.focus();
+
+        }, 100);
+    }
+
+
+    // ==========================================
+    // 9. FERMETURE DE LA MODALE
+    // ==========================================
+
+    function closeModal() {
+
+        modal.classList.remove("show");
+
+        form.reset();
+    }
+
+    document.getElementById("closeModal")
+        ?.addEventListener("click", closeModal);
+
+    document.getElementById("cancelModal")
+        ?.addEventListener("click", closeModal);
+
+    modal.addEventListener("click", function (event) {
+
+        if (event.target === modal) {
+            closeModal();
+        }
+    });
+
+    document.addEventListener("keydown", function (event) {
+
+        if (
+            event.key === "Escape" &&
+            modal.classList.contains("show")
+        ) {
+            closeModal();
+        }
+    });
+
+
+    // ==========================================
+    // 10. BOUTON INSERTION
+    // ==========================================
+
+    btnAjout?.addEventListener("click", function () {
+
+        openModal();
+    });
+
+
+    // ==========================================
+    // 11. INSERTION / MODIFICATION
+    // ==========================================
+
+    form.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const id = taskId.value;
+
+        const description = taskDescription.value.trim();
+
+        const date = taskDate.value;
+
+        // Validation
+
+        if (!description || !date) {
+
+            showToast(
+                "Veuillez renseigner tous les champs.",
+                true
+            );
+
+            return;
+        }
+
+        // Vérification de la date
+
+        const selectedDate = new Date(date + "T00:00:00");
+
+        if (Number.isNaN(selectedDate.getTime())) {
+
+            showToast("Date invalide.", true);
+
+            return;
+        }
+
+        const previousTasks = [...tasks];
+
+        // MODIFICATION
+
+        if (id) {
+
+            tasks = tasks.map(task => {
+
+                if (String(task.id) === id) {
+
+                    return {
+                        ...task,
+                        description,
+                        date
+                    };
+                }
+
+                return task;
+            });
+
+        }
+
+        // INSERTION
+
+        else {
+
+            tasks.push({
+
+                id: window.crypto?.randomUUID
+                    ? window.crypto.randomUUID()
+                    : String(Date.now()) +
+                      Math.random().toString(16).slice(2),
+
+                description,
+                date
+            });
+        }
+
+        // SAUVEGARDE
+
+        if (!saveTasks()) {
+
+            tasks = previousTasks;
+
+            return;
+        }
+
+        closeModal();
+
+        renderTable();
+
+        if (id) {
+
+            showToast(
+                "Tâche modifiée avec succès."
+            );
+
+        } else {
+
+            showToast(
+                "Tâche insérée avec succès."
+            );
+        }
+    });
+
+
+    // ==========================================
+    // 12. MODIFIER / SUPPRIMER
+    // ==========================================
+
+    tableBody.addEventListener("click", function (event) {
+
+        const button = event.target.closest(
+            "button[data-action]"
+        );
+
+        if (!button) return;
+
+        const id = button.dataset.id;
+
+        const task = tasks.find(item =>
+            String(item.id) === id
+        );
+
+        if (!task) return;
+
+        // MODIFICATION
+
+        if (button.dataset.action === "edit") {
+
+            openModal(task);
+
+        }
+
+        // SUPPRESSION
+
+        if (button.dataset.action === "delete") {
+
+            const confirmed = confirm(
+                "Voulez-vous vraiment supprimer cette tâche ?"
+            );
+
+            if (!confirmed) return;
+
+            const previousTasks = [...tasks];
+
+            tasks = tasks.filter(item =>
+                String(item.id) !== id
+            );
+
+            if (!saveTasks()) {
+
+                tasks = previousTasks;
+
+                return;
+            }
+
+            renderTable();
+
+            showToast(
+                "Tâche supprimée avec succès."
+            );
+        }
+    });
+
+
+    // ==========================================
+    // 13. RECHERCHE
+    // ==========================================
+
+    searchDescription?.addEventListener(
+        "input",
+        renderTable
+    );
+
+    searchDate?.addEventListener(
+        "change",
+        renderTable
+    );
+
+
+    // ==========================================
+    // 14. REINITIALISATION
+    // ==========================================
+
+    btnReset?.addEventListener("click", function () {
+
+        document.getElementById("taskSearchForm").reset();
+
+        renderTable();
+    });
+
+
+    // ==========================================
+    // 15. INITIALISATION
+    // ==========================================
+
+    loadTasks();
+
+    renderTable();
+
+    // Année automatique du footer
+
+    const footerYear = document.getElementById("footerYear");
+
+    if (footerYear) {
+
+        footerYear.textContent = new Date().getFullYear();
+    }
+
+    console.log(
+        "MCI Care : gestion des tâches supplémentaires initialisée."
+    );
+
+});
+
+
+</script>
+		<!-- MAIN -->
+	</section>
+    
+	<!-- CONTENT -->
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../../Include/script.js"></script>
+</html>

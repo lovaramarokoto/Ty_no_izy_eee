@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Boxicons -->
+	<link rel='stylesheet' href='../boxicons/specimen_files/css/boxicons.min.css' >
+    <link rel="stylesheet" href="../Include/css2.css">
+	<!-- My CSS -->
+	<link rel="stylesheet" href="../Include/style.css">
+	
+
+	<title>MCI Care | Mada</title>
+</head>
+<body>
+
+
+	<!-- SIDEBAR -->
+	<section id="sidebar">
+		
+
+<a href="#" class="brand">
+    <img
+        src="../img/logo.png"
+        class="brand-logo"
+        alt="Logo MCI Care"
+    >
+
+    <div class="brand-collaboration">
+        <img
+            src="../img/Esprit d’équipe et collaboration.png"
+            alt="Esprit d’équipe et collaboration"
+            class="collaboration-img"
+        >
+    </div>
+</a>
+<style>
+	
+/* ========================================
+   IDENTITE VISUELLE - SIDEBAR MCI CARE
+======================================== */
+
+#sidebar .brand {
+    width: 98%;
+
+    height: 115px;
+    min-height: 115px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+border-radius: 14px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f0f7ff 100%
+    );
+
+    border-bottom: 1px solid rgba(60, 145, 230, 0.15);
+}
+
+/* Logo à gauche */
+#sidebar .brand .brand-logo {
+    display: block;
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+/* Espace de collaboration à droite */
+#sidebar .brand .brand-collaboration {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 91px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 5px;
+
+    background: linear-gradient(
+        145deg,
+        #e8f3ff,
+        #ffffff 55%,
+        #d9ecff
+    );
+
+    border: 1px solid rgba(60, 145, 230, 0.25);
+
+    box-shadow:
+        0 4px 12px rgba(35, 94, 160, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    transition: all 0.3s ease;
+}
+
+/* Image : utilise tout l'espace disponible */
+#sidebar .brand .collaboration-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+
+    margin: 0;
+    border-radius: 9px;
+
+    transition: transform 0.35s ease;
+}
+
+/* Effet au survol */
+#sidebar .brand:hover .brand-logo {
+    transform: scale(1.06);
+}
+
+#sidebar .brand:hover .brand-collaboration {
+    border-color: #3c91e6;
+
+    box-shadow:
+        0 6px 18px rgba(60, 145, 230, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+#sidebar .brand:hover .collaboration-img {
+    transform: scale(1.04);
+}
+
+/* Sidebar réduite */
+#sidebar.hide .brand {
+    width: 60px;
+    min-height: 70px;
+    height: 70px;
+    /* padding: 8px 5px; */
+    justify-content: center;
+}
+
+#sidebar.hide .brand .brand-logo {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+}
+
+#sidebar.hide .brand .brand-collaboration {
+    display: none;
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    #sidebar .brand *,
+    #sidebar .brand *::before,
+    #sidebar .brand *::after {
+        transition: none !important;
+    }
+}
+
+</style>
+
+		<ul class="side-menu top">
+			<li class="active">
+				<a href="#">
+					<i class="bx bx-dashboard" ></i>
+					<span class="text">Tableau de bord</span>
+				</a>
+			</li>
+			
+<li class="sla-menu">
+    <a href="#" class="sla-toggle">
+        <i class="bx bx-trending-up"></i>
+        <span class="text">SERVICE LEVEL AGREEMENT</span>
+        <!-- <i class="bx bx-chevron-down sla-arrow"></i> -->
+    </a>
+
+    <ul class="sla-options">
+        <li>
+            <a href="#" data-value="reception">
+                <i class="bx bx-user-check"></i>
+                <span>Réception</span>
+            </a>
+        </li>
+        <li>
+            <a href="#" data-value="medecin-conseil">
+                <i class="bx bx-heart"></i>
+                <span>Médecin conseil</span>
+            </a>
+        </li>
+        <li>
+            <a href="#" data-value="charge-sinistre">
+                <i class="bx bx-file"></i>
+                <span>Chargé(e) de sinistre</span>
+            </a>
+        </li>
+        <li>
+            <a href="#" data-value="sinistre">
+                <i class="bx bx-clipboard"></i>
+                <span>Sinistre</span>
+            </a>
+        </li>
+        <li>
+            <a href="#" data-value="prod">
+                <i class="bx bx-briefcase"></i>
+                <span>Production</span>
+            </a>
+        </li>
+        <li>
+            <a href="#" data-value="gp">
+                <i class="bx bx-group"></i>
+                <span>Gestion de portefeuille</span>
+            </a>
+        </li>
+        <li>
+            <a href="#" data-value="medical">
+                <i class="bx bx-heart"></i>
+                <span>Médical</span>
+            </a>
+        </li>
+        <li>
+            <a href="#" data-value="comptabilite">
+                <i class="bx bx-calculator"></i>
+                <span>Comptabilité</span>
+            </a>
+        </li>
+    </ul>
+</li>
+
+
+<style>
+	
+/* ===== MENU SLA ===== */
+#sidebar .sla-menu {
+    position: relative;
+}
+
+/* Élément principal */
+/* #sidebar .sla-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+} */
+
+#sidebar .sla-toggle .text {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+#sidebar .sla-arrow {
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+/* Rotation de la flèche */
+#sidebar .sla-menu.open .sla-arrow {
+    transform: rotate(180deg);
+}
+
+/* Liste déroulante */
+#sidebar .sla-options {
+    display: none;
+    list-style: none;
+    margin: 8px 10px 10px 42px;
+    padding: 6px;
+    background: var(--light);
+    border: 1px solid rgba(128, 128, 128, 0.16);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Ouverture du menu */
+#sidebar .sla-menu.open .sla-options {
+    display: block;
+}
+
+/* Options */
+#sidebar .sla-options li {
+    margin: 2px 0;
+}
+
+#sidebar .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--dark);
+    font-family: var(--lato);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+/* Icônes des options */
+#sidebar .sla-options li a i {
+    font-size: 17px;
+    min-width: 18px;
+    color: #64748b;
+    transition: color 0.2s ease;
+}
+
+/* Survol */
+#sidebar .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+    transform: translateX(3px);
+}
+
+#sidebar .sla-options li a:hover i {
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+#sidebar .sla-options li a.active i {
+    color: #2563eb;
+}
+
+/* Animation */
+@keyframes slaFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sidebar réduite */
+#sidebar.hide .sla-menu {
+    position: relative;
+}
+
+/* Icône SLA cliquable */
+#sidebar.hide .sla-menu > .sla-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Masquer uniquement le texte du menu */
+#sidebar.hide .sla-menu > .sla-toggle .text,
+#sidebar.hide .sla-menu > .sla-toggle .sla-arrow {
+    display: none;
+}
+
+/* Icône principale */
+#sidebar.hide .sla-menu > .sla-toggle > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    min-width: 24px;
+}
+
+/* Panneau flottant fermé par défaut */
+#sidebar.hide .sla-menu > .sla-options {
+    display: none;
+    position: fixed;
+
+    /* Position calculée par JavaScript */
+    top: 100px;
+    left: 85px;
+
+    width: 255px;
+    max-width: calc(100vw - 100px);
+    max-height: calc(100vh - 30px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+
+    background: var(--light, #ffffff);
+    border: 1px solid rgba(128, 128, 128, 0.18);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+
+    z-index: 99999;
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Affichage lorsque l'on clique sur l'icône */
+#sidebar.hide .sla-menu.open > .sla-options {
+    display: block;
+}
+
+/* Options lisibles */
+#sidebar.hide .sla-options li {
+    display: block;
+    margin: 2px 0;
+}
+
+#sidebar.hide .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    color: var(--dark, #263445);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Icônes des options toujours visibles */
+#sidebar.hide .sla-options li a i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 20px;
+    font-size: 18px;
+}
+
+/* Texte des options */
+#sidebar.hide .sla-options li a span {
+    display: inline;
+    white-space: normal;
+}
+
+/* Hover */
+#sidebar.hide .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar.hide .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+</style>
+<script>
+	
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const sidebar = document.querySelector("#sidebar");
+    const slaMenu = sidebar?.querySelector(".sla-menu");
+    const slaToggle = slaMenu?.querySelector(".sla-toggle");
+    const slaOptions = slaMenu?.querySelector(".sla-options");
+
+    if (!sidebar || !slaMenu || !slaToggle || !slaOptions) return;
+
+    slaToggle.setAttribute("role", "button");
+    slaToggle.setAttribute("tabindex", "0");
+    slaToggle.setAttribute("aria-expanded", "false");
+
+    // Positionner le panneau selon la position réelle de l'icône
+    function positionSlaOptions() {
+        if (!sidebar.classList.contains("hide")) return;
+        if (!slaMenu.classList.contains("open")) return;
+
+        const iconRect = slaToggle.getBoundingClientRect();
+        const panelWidth = slaOptions.offsetWidth;
+        const panelHeight = slaOptions.offsetHeight;
+
+        const gap = 10;
+        const margin = 12;
+
+        // À droite de la sidebar
+        let left = sidebar.getBoundingClientRect().right + gap;
+
+        // Empêcher le panneau de dépasser à droite
+        if (left + panelWidth > window.innerWidth - margin) {
+            left = window.innerWidth - panelWidth - margin;
+        }
+
+        // Aligner le haut du panneau avec l'icône
+        let top = iconRect.top;
+
+        // Garder le panneau entièrement visible verticalement
+        if (top + panelHeight > window.innerHeight - margin) {
+            top = window.innerHeight - panelHeight - margin;
+        }
+
+        top = Math.max(margin, top);
+
+        slaOptions.style.left = `${Math.max(margin, left)}px`;
+        slaOptions.style.top = `${top}px`;
+    }
+
+    function closeSlaMenu() {
+        slaMenu.classList.remove("open");
+        slaToggle.setAttribute("aria-expanded", "false");
+    }
+
+    function toggleSlaMenu() {
+        const isOpening = !slaMenu.classList.contains("open");
+
+        // Fermer les autres menus SLA éventuels
+        document.querySelectorAll("#sidebar .sla-menu.open")
+            .forEach(function (menu) {
+                menu.classList.remove("open");
+                menu.querySelector(".sla-toggle")
+                    ?.setAttribute("aria-expanded", "false");
+            });
+
+        if (isOpening) {
+            slaMenu.classList.add("open");
+            slaToggle.setAttribute("aria-expanded", "true");
+
+            // Mesurer le panneau une fois affiché
+            requestAnimationFrame(positionSlaOptions);
+        }
+    }
+
+    // Clic sur l'icône SLA
+    slaToggle.addEventListener("click", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleSlaMenu();
+    });
+
+    // Accessibilité clavier
+    slaToggle.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            toggleSlaMenu();
+        }
+
+        if (event.key === "Escape") {
+            closeSlaMenu();
+        }
+    });
+
+    // Sélection d'un service
+    slaOptions.querySelectorAll("a[data-value]")
+        .forEach(function (option) {
+            option.addEventListener("click", function (event) {
+                event.preventDefault();
+                event.stopPropagation();
+
+                slaOptions.querySelectorAll("a[data-value]")
+                    .forEach(function (item) {
+                        item.classList.remove("active");
+                    });
+
+                this.classList.add("active");
+
+                const selectedValue = this.dataset.value;
+
+                console.log("Service sélectionné :", selectedValue);
+
+                closeSlaMenu();
+
+                // Ajouter ici le traitement correspondant au service
+            });
+        });
+
+    // Fermer en cliquant en dehors
+    document.addEventListener("click", function (event) {
+        if (!slaMenu.contains(event.target)) {
+            closeSlaMenu();
+        }
+    });
+
+    // Repositionner si la fenêtre change de taille
+    window.addEventListener("resize", positionSlaOptions);
+
+    // Repositionner pendant le défilement
+    window.addEventListener("scroll", positionSlaOptions, true);
+
+    // Fermer le panneau lorsque la sidebar est rouverte
+    const observer = new MutationObserver(function () {
+        if (!sidebar.classList.contains("hide")) {
+            closeSlaMenu();
+        } else if (slaMenu.classList.contains("open")) {
+            requestAnimationFrame(positionSlaOptions);
+        }
+    });
+
+    observer.observe(sidebar, {
+        attributes: true,
+        attributeFilter: ["class"]
+    });
+});
+
+
+</script>
+			<li>
+				<a href="#">
+				<i class="bx bx-group"></i>
+					<span class="text">Liste des Utilisateurs</span>
+				</a>
+			</li>
+			<li>
+				<a href="#">
+					<i class="bx bx-history"></i>
+					<span class="text">Historiques</span>
+				</a>
+			</li>
+			<!-- <li>
+				<a href="#">
+					<i class='bx bxs-group' ></i>
+					<span class="text">Team</span>
+				</a>
+			</li> -->
+		</ul>
+		
+	</section>
+	<!-- SIDEBAR -->
+
+
+
+	<!-- CONTENT -->
+	<section id="content">
+		<!-- NAVBAR -->
+		<nav>
+			<i class="bx bx-menu"></i>
+			
+			<a href="#" class="nav-link"><h3>Administrateur</h3></a>
+			<form action="#">
+				<div class="form-input">
+					<!-- <input type="search" placeholder="Search...">
+					<button type="submit" class="search-btn"><i class='bx bx-search' ></i></button> -->
+				</div>
+			</form>
+			<!-- <input type="checkbox" id="switch-mode" hidden>
+			<label for="switch-mode" class="switch-mode"></label> -->
+			
+			<a href="#" class="profile">
+				<img src="../img/avatar.jpg">
+			</a>
+			<label for="#">Mihary</label>
+			<i class="bx bx-wifi" style="color: #22c55e;"></i>
+			<a href="#" class="notification">
+				<i class='bx bxs-bell' ></i>
+				<span class="num">8</span>
+			</a>
+			
+
+<button type="button" class="options-btn" title="Plus d'options">
+    <i class="bx bx-dots-horizontal-rounded"></i>
+</button>
+<style>
+	
+/* Bouton options */
+.options-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    background: transparent;
+    color: #64748b;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Survol */
+.options-btn:hover {
+    background: #eaf2fc;
+    color: #3c91e6;
+    border-color: #d5e6fa;
+    box-shadow: 0 4px 12px rgba(60, 145, 230, 0.12);
+    transform: translateY(-2px);
+}
+
+/* Clic */
+.options-btn:active {
+    transform: scale(0.94);
+}
+
+/* Accessibilité clavier */
+.options-btn:focus-visible {
+    outline: 2px solid #3c91e6;
+    outline-offset: 3px;
+}
+
+</style>
+
+		</nav>
+		<!-- NAVBAR -->
+
+		<!-- MAIN -->
+	<main class="dashboard">
+
+
+   <div class="haut" style="display: flex; justify-content: space-between;">
+		
+	
+<div class="haut">
+    <div class="titre-page">
+        <span class="icone-page">
+            <i class="bx bx-grid-alt"></i>
+        </span>
+
+        <div class="titre-contenu">
+            <h1>Tableau de bord</h1>
+
+            <div class="fil-ariane">
+                <span>Administration</span>
+                <i class="bx bx-chevron-right"></i>
+                <span class="page-active">Vue globale</span>
+            </div>
+        </div>
+    </div>
+
+  
+</div>
+
+<style>
+	
+
+
+.titre-page {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icone-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+
+    color: #ffffff;
+    background: linear-gradient(135deg, #0878bd, #25c3eb);
+    border-radius: 14px;
+    box-shadow: 0 5px 12px rgba(37, 195, 235, 0.25);
+}
+
+.icone-page i {
+    font-size: 28px;
+}
+
+.titre-contenu h1 {
+    margin: 0 0 8px;
+    color: #163451;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+.fil-ariane {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    color: #8191a5;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.fil-ariane i {
+    color: #a5b4c5;
+    font-size: 17px;
+}
+
+.fil-ariane .page-active {
+    color: #0c9fca;
+    font-weight: 700;
+}
+
+.badge-page {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 15px;
+    color: #087da5;
+    background: #e8f9ff;
+    border: 1px solid #c8f0fc;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.badge-page i {
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+    .haut {
+        align-items: flex-start;
+        padding: 16px;
+    }
+
+    .icone-page {
+        width: 44px;
+        height: 44px;
+    }
+
+    .titre-contenu h1 {
+        font-size: 19px;
+    }
+
+    .badge-page {
+        display: none;
+    }
+}
+
+</style>
+    <div class="dashboard-header" >
+       
+
+        <div class="dashboard-date">
+            <div class="date-icon">
+                <i class="bx bx-calendar"></i>
+            </div>
+            <div>
+                <span>Année de référence</span>
+                <strong id="currentYear">2026</strong>
+            </div>
+        </div>
+		</div>
+   
+	</div>
+
+    <!-- INDICATEURS GÉNÉRAUX -->
+   
+
+    <div class="stats-grid">
+
+        <article class="stat-card blue-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                    <i class="bx bx-user-check"></i>
+                </div>
+                <span class="stat-label">RÉCEPTION</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="reception">70%</h3>
+                <p>Dossiers traités</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-trending-up"></i>
+                <span>Volume d'activité</span>
+            </div>
+        </article>
+
+        <article class="stat-card teal-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                    <i class="bx bx-heart"></i>
+                </div>
+                <span class="stat-label">MÉDECIN CONSEIL</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="medecin">80%</h3>
+                <p>Dossiers examinés</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-pulse"></i>
+                <span>Activité médicale</span>
+            </div>
+        </article>
+
+        <article class="stat-card violet-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                    <i class="bx bx-file"></i>
+                </div>
+                <span class="stat-label">CHARGÉ(E) DE SINISTRE</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="chargeSinistre">80%</h3>
+                <p>Dossiers validé et payé</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-trending-up"></i>
+                <span>Gestion des sinistres</span>
+            </div>
+        </article>
+		 <article class="stat-card navy-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                    <i class="bx bx-clipboard"></i>
+                </div>
+                <span class="stat-label">Sinistre TP ET RD</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="utilisateurs">88%</h3>
+                <p>Dossiers traité en moyenne</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-shield-quarter"></i>
+                <span>Effectif enregistré</span>
+            </div>
+        </article>
+
+        <article class="stat-card orange-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                    <i class="bx bx-briefcase"></i>
+                </div>
+                <span class="stat-label">PRODUCTION</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="production">77%</h3>
+                <p>Opérations réalisées</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-chart"></i>
+                <span>Activité de production</span>
+            </div>
+        </article>
+
+        <article class="stat-card cyan-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                    <i class="bx bx-group"></i>
+                </div>
+                <span class="stat-label">GESTION DE PORTEFEUILLE</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="portefeuille">60%</h3>
+                <p>Opérations réalisées</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-trending-up"></i>
+                <span>Suivi des portefeuilles</span>
+            </div>
+        </article>
+
+        <article class="stat-card pink-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                   <i class="bx bx-heart"></i>
+                </div>
+                <span class="stat-label">MÉDICAL / PRESTATIONS</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="medical">75%</h3>
+                <p>Prestations traitées</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-pulse"></i>
+                <span>Suivi des prestations</span>
+            </div>
+        </article>
+
+        <article class="stat-card green-card">
+            <div class="stat-top">
+                <div class="stat-icon">
+                    <i class="bx bx-calculator"></i>
+                </div>
+                <span class="stat-label">COMPTABILITÉ</span>
+            </div>
+            <div class="stat-content">
+                <h3 data-stat="comptabilite">80%</h3>
+                <p>Opérations réalisées</p>
+            </div>
+            <div class="stat-footer">
+                <i class="bx bx-check-circle"></i>
+                <span>Activité comptable</span>
+            </div>
+        </article>
+
+       
+
+    </div>
+
+    <!-- GRAPHIQUE ANNUEL -->
+    <section class="analytics-card">
+
+        <div class="analytics-header">
+            <div class="analytics-title">
+                <span class="analytics-icon">
+                    <i class="bx bx-line-chart"></i>
+                </span>
+
+                <div>
+                    <h2>Analyse de la productivité</h2>
+                    <p>
+                        Comparaison annuelle des activités
+                        par service
+                    </p>
+                </div>
+            </div>
+
+            <div class="chart-filters">
+                <label for="chartYear">Année</label>
+                <select id="chartYear">
+                    <option value="all">Toutes les années</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                    <option value="2026" selected>2026</option>
+                </select>
+
+                <label for="chartType">Affichage</label>
+                <select id="chartType">
+                    <option value="bar">Histogramme</option>
+                    <option value="line">Courbes</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="chart-summary">
+            <div>
+                <span class="summary-label">Total des activités</span>
+                <strong id="totalActivities">8 939</strong>
+                <small id="periodLabel">Toutes les activités affichées</small>
+            </div>
+
+            <div class="summary-indicator">
+                <i class="bx bx-data"></i>
+                <span>Données de démonstration</span>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="productivityChart"></canvas>
+        </div>
+
+        <div class="chart-legend-note">
+            <i class="bx bx-info-circle"></i>
+            <span>
+                Les chiffres illustrent le fonctionnement du tableau
+                de bord. Ils ne proviennent pas du système de gestion
+                réel de MCI Care Madagascar.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer class="mci-footer">
+    <div class="mci-footer-line"></div>
+
+    <div class="mci-footer-content">
+        <span class="footer-copyright">
+            <i class="bx bx-copyright"></i>
+            <span id="footerYear"></span> MCI Care Madagascar
+        </span>
+
+        <span class="footer-author">
+            Réalisé par
+            <strong>
+                <i class="bx bx-code-alt"></i>
+                Lova Ramarokoto
+            </strong>
+        </span>
+    </div>
+</footer>
+
+</main>
+		<!-- MAIN -->
+	</section>
+	<!-- CONTENT -->
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../Include/script.js"></script>
+</html>

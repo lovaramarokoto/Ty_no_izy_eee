@@ -1,0 +1,2717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Boxicons -->
+	<link rel='stylesheet' href='../../boxicons/specimen_files/css/boxicons.min.css' >
+    <link rel="stylesheet" href="../../Include/css2.css">
+	<!-- My CSS -->
+	<link rel="stylesheet" href="../../Include/style.css">
+	
+
+	<title>MCI Care | Mada</title>
+</head>
+<body>
+        
+
+	<!-- SIDEBAR -->
+	<section id="sidebar">
+		
+
+<a href="#" class="brand">
+    <img
+        src="../../img/logo.png"
+        class="brand-logo"
+        alt="Logo MCI Care"
+    >
+
+    <div class="brand-collaboration">
+        <img
+            src="../../img/Esprit d’équipe et collaboration.png"
+            alt="Esprit d’équipe et collaboration"
+            class="collaboration-img"
+        >
+    </div>
+</a>
+<style>
+	
+/* ========================================
+   IDENTITE VISUELLE - SIDEBAR MCI CARE
+======================================== */
+
+#sidebar .brand {
+    width: 98%;
+
+    height: 115px;
+    min-height: 115px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+border-radius: 14px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f0f7ff 100%
+    );
+
+    border-bottom: 1px solid rgba(60, 145, 230, 0.15);
+}
+
+/* Logo à gauche */
+#sidebar .brand .brand-logo {
+    display: block;
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+/* Espace de collaboration à droite */
+#sidebar .brand .brand-collaboration {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 91px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 5px;
+
+    background: linear-gradient(
+        145deg,
+        #e8f3ff,
+        #ffffff 55%,
+        #d9ecff
+    );
+
+    border: 1px solid rgba(60, 145, 230, 0.25);
+
+    box-shadow:
+        0 4px 12px rgba(35, 94, 160, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    transition: all 0.3s ease;
+}
+
+/* Image : utilise tout l'espace disponible */
+#sidebar .brand .collaboration-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+
+    margin: 0;
+    border-radius: 9px;
+
+    transition: transform 0.35s ease;
+}
+
+/* Effet au survol */
+#sidebar .brand:hover .brand-logo {
+    transform: scale(1.06);
+}
+
+#sidebar .brand:hover .brand-collaboration {
+    border-color: #3c91e6;
+
+    box-shadow:
+        0 6px 18px rgba(60, 145, 230, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+#sidebar .brand:hover .collaboration-img {
+    transform: scale(1.04);
+}
+
+/* Sidebar réduite */
+#sidebar.hide .brand {
+    width: 60px;
+    min-height: 70px;
+    height: 70px;
+    /* padding: 8px 5px; */
+    justify-content: center;
+}
+
+#sidebar.hide .brand .brand-logo {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+}
+
+#sidebar.hide .brand .brand-collaboration {
+    display: none;
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    #sidebar .brand *,
+    #sidebar .brand *::before,
+    #sidebar .brand *::after {
+        transition: none !important;
+    }
+}
+
+</style>
+
+		<ul class="side-menu top">
+			
+			
+<li class="sla-menu active">
+    <a href="#" class="sla-toggle">
+        <i class="bx bx-briefcase"></i>
+        <span class="text">Espace de Travail</span>
+        <!-- <i class="bx bx-chevron-down sla-arrow"></i> -->
+    </a>
+
+    <ul class="sla-options">
+        <li >
+            <a href="Reclamation.html" data-value="reception" title="Réclamation" style="color: black;">
+               <i class="bx bx-error-circle" ></i>
+                <span>Réclamation</span>
+            </a>
+        </li>
+        <li >
+            <a href="Gestion_appel.html" data-value="medecin-conseil" title="Gestion des appels" style="color: black;" >
+                <!-- <i class="bx bx-support"></i> -->
+                <i class="bx bx-phone-call" ></i>
+
+                <span>Gestion des appels</span>
+            </a>
+        </li>
+        <!-- <li>
+            <a href="#" data-value="charge-sinistre" title="Communiquer" style="color: black;">
+                <i class="bx bx-envelope"></i>
+                <span>Communiquer</span>
+            </a>
+        </li> -->
+        <li class="active">
+            <a href="Insertion_prest.html" data-value="sinistre" title="Insertion prestataire" >
+                <i class="bx bx-building" style="color: #2563eb"></i>
+                <span>Insertion prestataire</span>
+            </a>
+        </li>
+        <li >
+            <a href="#" data-value="prod" title="Autres Tâche(s)" style="color: black;">
+                <i class="bx bx-grid"></i>
+                <span>Autres</span>
+            </a>
+        </li>
+      
+    </ul>
+</li>
+
+
+<style>
+	
+/* ===== MENU SLA ===== */
+#sidebar .sla-menu {
+    position: relative;
+}
+
+/* Élément principal */
+/* #sidebar .sla-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+} */
+
+#sidebar .sla-toggle .text {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+}
+
+#sidebar .sla-arrow {
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+/* Rotation de la flèche */
+#sidebar .sla-menu.open .sla-arrow {
+    transform: rotate(180deg);
+}
+
+/* Liste déroulante */
+#sidebar .sla-options {
+    display: none;
+    list-style: none;
+    margin: 8px 10px 10px 42px;
+    padding: 6px;
+    background: var(--light);
+    border: 1px solid rgba(128, 128, 128, 0.16);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Ouverture du menu */
+#sidebar .sla-menu.open .sla-options {
+    display: block;
+}
+
+/* Options */
+#sidebar .sla-options li {
+    margin: 2px 0;
+}
+
+#sidebar .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--dark);
+    font-family: var(--lato);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+        
+}
+
+/* Icônes des options */
+#sidebar .sla-options li a i {
+    font-size: 17px;
+    min-width: 18px;
+    color: #64748b;
+    transition: color 0.2s ease;
+}
+
+/* Survol */
+#sidebar .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+    transform: translateX(3px);
+}
+
+#sidebar .sla-options li a:hover i {
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+#sidebar .sla-options li a.active i {
+    color: #2563eb;
+}
+
+/* Animation */
+@keyframes slaFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sidebar réduite */
+#sidebar.hide .sla-menu {
+    position: relative;
+}
+
+/* Icône SLA cliquable */
+#sidebar.hide .sla-menu > .sla-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Masquer uniquement le texte du menu */
+#sidebar.hide .sla-menu > .sla-toggle .text,
+#sidebar.hide .sla-menu > .sla-toggle .sla-arrow {
+    display: none;
+}
+
+/* Icône principale */
+#sidebar.hide .sla-menu > .sla-toggle > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    min-width: 24px;
+}
+
+/* Panneau flottant fermé par défaut */
+#sidebar.hide .sla-menu > .sla-options {
+    display: none;
+    position: fixed;
+
+    /* Position calculée par JavaScript */
+    top: 100px;
+    left: 85px;
+
+    width: 355px;
+    max-width: calc(100vw - 100px);
+    max-height: calc(100vh - 30px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+
+    background: var(--light, #ffffff);
+    border: 1px solid rgba(128, 128, 128, 0.18);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+
+    z-index: 99999;
+    animation: slaFadeIn 0.2s ease;
+}
+
+/* Affichage lorsque l'on clique sur l'icône */
+#sidebar.hide .sla-menu.open > .sla-options {
+    display: block;
+}
+
+/* Options lisibles */
+#sidebar.hide .sla-options li {
+    display: block;
+    margin: 2px 0;
+}
+
+#sidebar.hide .sla-options li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+
+    white-space: normal;
+    overflow-wrap: anywhere;
+
+    color: var(--dark, #263445);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Icônes des options toujours visibles */
+#sidebar.hide .sla-options li a i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 20px;
+    font-size: 18px;
+}
+
+/* Texte des options */
+#sidebar.hide .sla-options li a span {
+    display: inline;
+    white-space: normal;
+}
+
+/* Hover */
+#sidebar.hide .sla-options li a:hover {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+}
+
+/* Option sélectionnée */
+#sidebar.hide .sla-options li a.active {
+    background: rgba(59, 130, 246, 0.12);
+    color: #2563eb;
+    font-weight: 700;
+}
+
+</style>
+<script>
+	
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const sidebar = document.querySelector("#sidebar");
+    const slaMenu = sidebar?.querySelector(".sla-menu");
+    const slaToggle = slaMenu?.querySelector(".sla-toggle");
+    const slaOptions = slaMenu?.querySelector(".sla-options");
+
+    if (!sidebar || !slaMenu || !slaToggle || !slaOptions) return;
+
+    slaToggle.setAttribute("role", "button");
+    slaToggle.setAttribute("tabindex", "0");
+    slaToggle.setAttribute("aria-expanded", "false");
+
+    // Positionner le panneau selon la position réelle de l'icône
+    function positionSlaOptions() {
+        if (!sidebar.classList.contains("hide")) return;
+        if (!slaMenu.classList.contains("open")) return;
+
+        const iconRect = slaToggle.getBoundingClientRect();
+        const panelWidth = slaOptions.offsetWidth;
+        const panelHeight = slaOptions.offsetHeight;
+
+        const gap = 10;
+        const margin = 12;
+
+        // À droite de la sidebar
+        let left = sidebar.getBoundingClientRect().right + gap;
+
+        // Empêcher le panneau de dépasser à droite
+        if (left + panelWidth > window.innerWidth - margin) {
+            left = window.innerWidth - panelWidth - margin;
+        }
+
+        // Aligner le haut du panneau avec l'icône
+        let top = iconRect.top;
+
+        // Garder le panneau entièrement visible verticalement
+        if (top + panelHeight > window.innerHeight - margin) {
+            top = window.innerHeight - panelHeight - margin;
+        }
+
+        top = Math.max(margin, top);
+
+        slaOptions.style.left = `${Math.max(margin, left)}px`;
+        slaOptions.style.top = `${top}px`;
+    }
+
+    function closeSlaMenu() {
+        slaMenu.classList.remove("open");
+        slaToggle.setAttribute("aria-expanded", "false");
+    }
+
+    function toggleSlaMenu() {
+        const isOpening = !slaMenu.classList.contains("open");
+
+        // Fermer les autres menus SLA éventuels
+        document.querySelectorAll("#sidebar .sla-menu.open")
+            .forEach(function (menu) {
+                menu.classList.remove("open");
+                menu.querySelector(".sla-toggle")
+                    ?.setAttribute("aria-expanded", "false");
+            });
+
+        if (isOpening) {
+            slaMenu.classList.add("open");
+            slaToggle.setAttribute("aria-expanded", "true");
+
+            // Mesurer le panneau une fois affiché
+            requestAnimationFrame(positionSlaOptions);
+        }
+    }
+
+    // Clic sur l'icône SLA
+    slaToggle.addEventListener("click", function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleSlaMenu();
+    });
+
+    // Accessibilité clavier
+    slaToggle.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            toggleSlaMenu();
+        }
+
+        if (event.key === "Escape") {
+            closeSlaMenu();
+        }
+    });
+
+    // Sélection d'un service
+   
+slaOptions.querySelectorAll("a[data-value]")
+    .forEach(function (option) {
+
+        option.addEventListener("click", function (event) {
+
+            const href = this.getAttribute("href");
+
+            // Si le lien mène vers une vraie page,
+            // laisser le navigateur effectuer la navigation.
+            if (href && href !== "#") {
+                return;
+            }
+
+            // Pour les options sans navigation
+            event.preventDefault();
+            event.stopPropagation();
+
+            slaOptions.querySelectorAll("a[data-value]")
+                .forEach(function (item) {
+                    item.classList.remove("active");
+                });
+
+            this.classList.add("active");
+
+            const selectedValue = this.dataset.value;
+
+            console.log("Option sélectionnée :", selectedValue);
+
+            closeSlaMenu();
+        });
+    });
+
+    // Fermer en cliquant en dehors
+    document.addEventListener("click", function (event) {
+        if (!slaMenu.contains(event.target)) {
+            closeSlaMenu();
+        }
+    });
+
+    // Repositionner si la fenêtre change de taille
+    window.addEventListener("resize", positionSlaOptions);
+
+    // Repositionner pendant le défilement
+    window.addEventListener("scroll", positionSlaOptions, true);
+
+    // Fermer le panneau lorsque la sidebar est rouverte
+    const observer = new MutationObserver(function () {
+        if (!sidebar.classList.contains("hide")) {
+            closeSlaMenu();
+        } else if (slaMenu.classList.contains("open")) {
+            requestAnimationFrame(positionSlaOptions);
+        }
+    });
+
+    observer.observe(sidebar, {
+        attributes: true,
+        attributeFilter: ["class"]
+    });
+});
+
+
+</script>
+			<li>
+				<a href="#">
+				<i class="bx bx-folder"></i>
+					<span class="text">Dossier à Problème</span>
+				</a>
+			</li>
+
+            <li>
+				<a href="#">
+				<i class="bx bx-trending-up"></i>
+					<span class="text">Mon SLA</span>
+				</a>
+			</li>
+			<li>
+				<a href="#">
+					<i class="bx bx-history"></i>
+					<span class="text">Historiques</span>
+				</a>
+			</li>
+			<!-- <li>
+				<a href="#">
+					<i class='bx bxs-group' ></i>
+					<span class="text">Team</span>
+				</a>
+			</li> -->
+		</ul>
+		
+	</section>
+	<!-- SIDEBAR -->
+
+
+
+	<!-- CONTENT -->
+	<section id="content">
+		<!-- NAVBAR -->
+		<nav>
+			<i class="bx bx-menu"></i>
+			
+			<a href="#" class="nav-link"><h3>Médicale</h3></a>
+			<form action="#">
+				<div class="form-input">
+					<!-- <input type="search" placeholder="Search...">
+					<button type="submit" class="search-btn"><i class='bx bx-search' ></i></button> -->
+				</div>
+			</form>
+			<!-- <input type="checkbox" id="switch-mode" hidden>
+			<label for="switch-mode" class="switch-mode"></label> -->
+			
+			<a href="#" class="profile">
+				<img src="../../img/avatar.jpg">
+			</a>
+			<label for="#">Valencia</label>
+			<i class="bx bx-wifi" style="color: #22c55e;"></i>
+			<a href="#" class="notification">
+				<i class='bx bxs-bell' ></i>
+				<span class="num">8</span>
+			</a>
+			
+
+<button type="button" class="options-btn" title="Plus d'options">
+    <i class="bx bx-dots-horizontal-rounded"></i>
+</button>
+<style>
+	
+/* Bouton options */
+.options-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    background: transparent;
+    color: #64748b;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Survol */
+.options-btn:hover {
+    background: #eaf2fc;
+    color: #3c91e6;
+    border-color: #d5e6fa;
+    box-shadow: 0 4px 12px rgba(60, 145, 230, 0.12);
+    transform: translateY(-2px);
+}
+
+/* Clic */
+.options-btn:active {
+    transform: scale(0.94);
+}
+
+/* Accessibilité clavier */
+.options-btn:focus-visible {
+    outline: 2px solid #3c91e6;
+    outline-offset: 3px;
+}
+
+</style>
+
+		</nav>
+		<!-- NAVBAR -->
+
+		<!-- MAIN -->
+	
+
+<main class="client-page">
+
+    <div class="client-heading">
+        <div>
+            <h1><i class="bx bx-building"></i> Insertion des prestataires</h1>
+            <p>Suivi des insertions et de la gestion des prestataires</p>
+        </div>
+    </div>
+
+    <!-- CATÉGORIES -->
+    <div class="category-cards" id="categoryCards">
+
+        <button class="category-card tp active"
+                data-status="TP" type="button">
+
+            <span class="cat-icon">
+                <i class="bx bx-star"></i>
+            </span>
+
+            <span class="cat-copy">
+                <small>PRESTATAIRE VOULANT TRAVAILLER AVEC NOUS</small>
+                <strong>Souhait</strong>
+            </span>
+
+            <span class="cat-count" id="countTP">0</span>
+        </button>
+
+        <button class="category-card rd"
+                data-status="RD" type="button">
+
+            <span class="cat-icon">
+                <i class="bx bx-certification"></i>
+            </span>
+
+            <span class="cat-copy">
+                <small>SÉLECTION ET VALIDATION DES PRESTATAIRES</small>
+                <strong>Agrément</strong>
+            </span>
+
+            <span class="cat-count" id="countRD">0</span>
+        </button>
+
+        <button class="category-card urgent"
+                data-status="URGENT" type="button">
+
+            <span class="cat-icon">
+                <i class="bx bx-list-check"></i>
+            </span>
+
+            <span class="cat-copy">
+                <small>À LA DEMANDE DES CLIENTS</small>
+                <strong>Référencement</strong>
+            </span>
+
+            <span class="cat-count" id="countURGENT">0</span>
+        </button>
+
+    </div>
+
+    <!-- TABLEAU -->
+    <section class="content-card">
+
+        <div class="table-toolbar">
+
+            <h2 id="tableTitle">
+                <i class="bx bx-list-ul"></i> Liste des souhaits
+            </h2>
+
+            <div class="toolbar-actions">
+
+                <div class="search-box">
+                    <i class="bx bx-search"></i>
+                    <input type="search"
+                           id="searchProvider"
+                           placeholder="Rechercher un prestataire...">
+                </div>
+
+                <input type="date"
+                       id="filterDate"
+                       class="date-filter"
+                       title="Filtrer par date d'insertion">
+
+                <button type="button"
+                        class="btn-primary"
+                        id="addProviderBtn">
+                    <i class="bx bx-plus"></i>
+                    Ajouter
+                </button>
+
+            </div>
+        </div>
+
+        <div class="table-container">
+
+            <table class="provider-table">
+
+               <thead>
+                    <tr>
+                        <th>Nom prestataire</th>
+                        <th>Services</th>
+                        <th>Date d'insertion</th>
+                        <th>Exigence</th>
+                        <th id="clientRequestHeader" style="display: none;">
+                            À la demande du client
+                        </th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="providerTableBody">
+                    <!-- Généré par JavaScript -->
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+     <footer class="mci-footer">
+    <div class="mci-footer-line"></div>
+
+    <div class="mci-footer-content">
+        <span class="footer-copyright">
+            <i class="bx bx-copyright"></i>
+            <span id="footerYear"></span> MCI Care Madagascar
+        </span>
+
+        <span class="footer-author">
+            Réalisé par
+            <strong>
+                <i class="bx bx-code-alt"></i>
+                Lova Ramarokoto
+            </strong>
+        </span>
+    </div>
+</footer>
+
+</main>
+
+<!-- MODAL INSERTION / MODIFICATION -->
+<div class="modal-overlay" id="providerModal">
+
+    <div class="provider-modal">
+
+        <div class="modal-header">
+
+            <h3 id="modalTitle">
+                <i class="bx bx-plus-circle"></i>
+                Nouveau prestataire
+            </h3>
+
+            <button type="button"
+                    class="modal-close"
+                    id="closeModalBtn">
+                <i class="bx bx-x"></i>
+            </button>
+
+        </div>
+
+        <form id="providerForm">
+
+            <div class="modal-body">
+
+                <input type="hidden" id="providerId">
+
+                <div class="form-group">
+
+                    <label for="providerName">
+                        Nom du prestataire <span class="required">*</span>
+                    </label>
+
+                    <input type="text"
+                           id="providerName"
+                           class="form-control"
+                           placeholder="Ex : Clinique Saint Paul"
+                           required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Services proposés <span class="required">*</span>
+                    </label>
+
+                    <div class="services-grid">
+
+                        <div class="service-option">
+                            <input type="checkbox"
+                                   id="serviceCentre"
+                                   value="Centre"
+                                   name="services">
+                            <label for="serviceCentre">
+                                <i class="bx bx-buildings"></i>
+                                Centre
+                            </label>
+                        </div>
+
+                        <div class="service-option">
+                            <input type="checkbox"
+                                   id="serviceImagerie"
+                                   value="Imagerie"
+                                   name="services">
+                            <label for="serviceImagerie">
+                                <i class="bx bx-image"></i>
+                                Imagerie
+                            </label>
+                        </div>
+
+                        <div class="service-option">
+                            <input type="checkbox"
+                                   id="serviceLabo"
+                                   value="Labo"
+                                   name="services">
+                            <label for="serviceLabo">
+                                <i class="bx bx-test-tube"></i>
+                                Labo
+                            </label>
+                        </div>
+
+                        <div class="service-option">
+                            <input type="checkbox"
+                                   id="servicePharmacie"
+                                   value="Pharmacie"
+                                   name="services">
+                            <label for="servicePharmacie">
+                                <i class="bx bx-capsule"></i>
+                                Pharmacie
+                            </label>
+                        </div>
+
+                        <div class="service-option">
+                            <input type="checkbox"
+                                   id="serviceOptique"
+                                   value="Optique"
+                                   name="services">
+                            <label for="serviceOptique">
+                                <i class="bx bx-glasses"></i>
+                                Optique
+                            </label>
+                        </div>
+
+                    </div>
+
+                  <p class="service-help">
+                    <i class="bx bx-info-circle"></i>
+                    Vous pouvez sélectionner plusieurs services pour un même prestataire.
+                </p>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="providerDate">
+                        Date d'insertion <span class="required">*</span>
+                    </label>
+
+                    <input type="date"
+                           id="providerDate"
+                           class="form-control"
+                           required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="providerRequirement">
+                        Exigence
+                        <span style="font-weight:400;color:#9aa8b5;">
+                            (facultatif)
+                        </span>
+                    </label>
+
+                    <textarea id="providerRequirement"
+                              class="form-control"
+                              placeholder="Préciser les exigences éventuelles..."></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="providerStatus">
+                        Catégorie du prestataire
+                    </label>
+
+                    <select id="providerStatus"
+                            class="form-control"
+                            required>
+                        <option value="TP">Souhait</option>
+                        <option value="RD">Agrément</option>
+                        <option value="URGENT">Référencement</option>
+                    </select>
+
+                </div>
+
+                <!-- CHAMP AFFICHÉ UNIQUEMENT POUR LE RÉFÉRENCEMENT -->
+                            <div class="form-group" id="clientRequestGroup" style="display: none;">
+
+                                <label for="clientRequest">
+                                    À la demande du client <span class="required">*</span>
+                                </label>
+
+                                <textarea
+                                    id="clientRequest"
+                                    class="form-control"
+                                    placeholder="Préciser la demande du client..."
+                                    rows="3"></textarea>
+
+                            </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn-secondary"
+                        id="cancelModalBtn">
+                    Annuler
+                </button>
+
+                <button type="submit" class="btn-primary">
+                    <i class="bx bx-save"></i>
+                    Enregistrer
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+
+/* =====================================================
+   CONFIGURATION ET DONNÉES
+===================================================== */
+
+const STORAGE_KEY = "mci_care_prestataires_v1";
+const CATEGORY_STORAGE_KEY = "mci_care_active_category";
+
+const categories = {
+    TP: {
+        title: "Liste des souhaits",
+        count: "countTP"
+    },
+    RD: {
+        title: "Liste des agréments",
+        count: "countRD"
+    },
+    URGENT: {
+        title: "Liste des référencements",
+        count: "countURGENT"
+    }
+};
+
+let providers = loadProviders();
+
+let currentCategory =
+    localStorage.getItem(CATEGORY_STORAGE_KEY) || "TP";
+
+if (!categories[currentCategory]) {
+    currentCategory = "TP";
+}
+
+
+/* =====================================================
+   RÉFÉRENCES HTML
+===================================================== */
+
+const modal = document.getElementById("providerModal");
+const providerForm = document.getElementById("providerForm");
+
+const providerStatus = document.getElementById("providerStatus");
+const clientRequestGroup = document.getElementById("clientRequestGroup");
+const clientRequestInput = document.getElementById("clientRequest");
+
+
+/* =====================================================
+   CHARGEMENT LOCALSTORAGE
+===================================================== */
+
+function loadProviders() {
+
+    try {
+
+        const savedData = localStorage.getItem(STORAGE_KEY);
+
+        if (!savedData) {
+            return [];
+        }
+
+        const parsedData = JSON.parse(savedData);
+
+        if (!Array.isArray(parsedData)) {
+            return [];
+        }
+
+        // Compatibilité avec les anciens enregistrements
+        return parsedData.map(provider => ({
+            ...provider,
+            services: Array.isArray(provider.services)
+                ? provider.services
+                : [],
+            clientRequest: provider.clientRequest || ""
+        }));
+
+    } catch (error) {
+
+        console.error("Erreur de lecture localStorage :", error);
+
+        return [];
+
+    }
+
+}
+
+
+/* =====================================================
+   SAUVEGARDE LOCALSTORAGE
+===================================================== */
+
+function saveProviders() {
+
+    try {
+
+        localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify(providers)
+        );
+
+        return true;
+
+    } catch (error) {
+
+        console.error("Erreur de sauvegarde :", error);
+
+        showToast(
+            "Impossible de sauvegarder les données.",
+            "error"
+        );
+
+        return false;
+
+    }
+
+}
+
+
+/* =====================================================
+   GÉNÉRATION D'IDENTIFIANT
+===================================================== */
+
+function generateId() {
+
+    return "PREST-" + Date.now() + "-" +
+        Math.random().toString(36).substring(2, 7);
+
+}
+
+
+/* =====================================================
+   FORMATAGE DATE JJ/MM/AAAA
+===================================================== */
+
+function formatDate(dateString) {
+
+    if (!dateString) return "-";
+
+    const parts = dateString.split("-");
+
+    if (parts.length !== 3) {
+        return dateString;
+    }
+
+    return parts[2] + "/" + parts[1] + "/" + parts[0];
+
+}
+
+
+/* =====================================================
+   PROTECTION AFFICHAGE HTML
+===================================================== */
+
+function escapeHTML(value) {
+
+    return String(value ?? "").replace(/[&<>"']/g, function(char) {
+
+        const entities = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        };
+
+        return entities[char];
+
+    });
+
+}
+
+
+/* =====================================================
+   COMPTEURS DES CATÉGORIES
+===================================================== */
+
+function updateCounters() {
+
+    document.getElementById("countTP").textContent =
+        providers.filter(p => p.status === "TP").length;
+
+    document.getElementById("countRD").textContent =
+        providers.filter(p => p.status === "RD").length;
+
+    document.getElementById("countURGENT").textContent =
+        providers.filter(p => p.status === "URGENT").length;
+
+}
+
+
+/* =====================================================
+   CHANGEMENT DE CATÉGORIE
+===================================================== */
+
+function changeCategory(category) {
+
+    if (!categories[category]) return;
+
+    currentCategory = category;
+
+    // Mémoriser la catégorie
+    localStorage.setItem(
+        CATEGORY_STORAGE_KEY,
+        currentCategory
+    );
+
+    // Actualiser les cartes
+    document.querySelectorAll(".category-card").forEach(card => {
+
+        card.classList.toggle(
+            "active",
+            card.dataset.status === currentCategory
+        );
+
+    });
+
+    // Actualiser le titre
+    document.getElementById("tableTitle").innerHTML =
+        '<i class="bx bx-list-ul"></i> ' +
+        categories[currentCategory].title;
+
+    updateCounters();
+
+    renderTable();
+
+}
+
+
+// Événements des cartes
+document.querySelectorAll(".category-card").forEach(card => {
+
+    card.addEventListener("click", function() {
+
+        changeCategory(this.dataset.status);
+
+    });
+
+});
+
+
+/* =====================================================
+   AFFICHAGE CONDITIONNEL DU CHAMP DEMANDE CLIENT
+===================================================== */
+
+function toggleClientRequestField() {
+
+    if (!providerStatus || !clientRequestGroup || !clientRequestInput) {
+        return;
+    }
+
+    const isReferencement = providerStatus.value === "URGENT";
+
+    clientRequestGroup.style.display =
+        isReferencement ? "block" : "none";
+
+    clientRequestInput.required = isReferencement;
+
+    if (!isReferencement) {
+        clientRequestInput.value = "";
+    }
+
+}
+
+
+// Détecter le changement de catégorie dans le formulaire
+providerStatus.addEventListener("change", function() {
+
+    toggleClientRequestField();
+
+});
+
+
+/* =====================================================
+   AFFICHAGE DU TABLEAU
+===================================================== */
+
+function renderTable() {
+
+    const tbody = document.getElementById("providerTableBody");
+
+    const requestHeader =
+        document.getElementById("clientRequestHeader");
+
+    const searchValue = document
+        .getElementById("searchProvider")
+        .value
+        .trim()
+        .toLowerCase();
+
+    const dateValue = document
+        .getElementById("filterDate")
+        .value;
+
+
+    // Afficher ou masquer la colonne demande client
+    if (requestHeader) {
+
+        requestHeader.style.display =
+            currentCategory === "URGENT"
+                ? "table-cell"
+                : "none";
+
+    }
+
+
+    // Filtrage des prestataires
+    let filteredProviders = providers.filter(provider => {
+
+        const sameCategory =
+            provider.status === currentCategory;
+
+        const sameName =
+            String(provider.name || "")
+                .toLowerCase()
+                .includes(searchValue);
+
+        const sameDate =
+            !dateValue || provider.date === dateValue;
+
+        return sameCategory && sameName && sameDate;
+
+    });
+
+
+    // Tri par date décroissante
+    filteredProviders.sort((a, b) => {
+
+        return (b.date || "").localeCompare(a.date || "");
+
+    });
+
+
+    // Aucun résultat
+    if (filteredProviders.length === 0) {
+
+        tbody.innerHTML = `
+            <tr>
+                <td colspan="${currentCategory === "URGENT" ? 6 : 5}"
+                    class="empty-state">
+
+                    <i class="bx bx-folder-open"></i>
+
+                    Aucun prestataire trouvé dans cette catégorie.
+
+                </td>
+            </tr>
+        `;
+
+        return;
+
+    }
+
+
+    // Génération des lignes
+    tbody.innerHTML = filteredProviders.map(provider => {
+
+        // Services
+        const servicesHTML = provider.services.map(service => {
+
+            const centreClass =
+                service === "Centre" ? "centre" : "";
+
+            return `
+                <span class="service-tag ${centreClass}">
+                    ${escapeHTML(service)}
+                </span>
+            `;
+
+        }).join("");
+
+
+        // Exigence
+        const requirementHTML = provider.requirement
+            ? `<span class="requirement-text">
+                    ${escapeHTML(provider.requirement)}
+               </span>`
+            : `<span class="empty-requirement">
+                    Non renseignée
+               </span>`;
+
+
+        // Demande du client
+        const clientRequestHTML = provider.clientRequest
+            ? `<span class="requirement-text">
+                    ${escapeHTML(provider.clientRequest)}
+               </span>`
+            : `<span class="empty-requirement">
+                    Non renseignée
+               </span>`;
+
+
+        return `
+            <tr>
+
+                <td>
+                    <span class="provider-name">
+                        ${escapeHTML(provider.name)}
+                    </span>
+                </td>
+
+                <td>
+                    <div class="service-list">
+                        ${servicesHTML}
+                    </div>
+                </td>
+
+                <td>
+                    ${formatDate(provider.date)}
+                </td>
+
+                <td>
+                    ${requirementHTML}
+                </td>
+
+                ${
+                    currentCategory === "URGENT"
+                    ? `
+                        <td>
+                            ${clientRequestHTML}
+                        </td>
+                    `
+                    : ""
+                }
+
+                <td>
+                    <div class="action-buttons">
+
+                        <button type="button"
+                                class="action-btn edit-btn"
+                                title="Modifier"
+                                onclick="editProvider('${escapeHTML(provider.id)}')">
+
+                            <i class="bx bx-edit"></i>
+
+                        </button>
+
+                        <button type="button"
+                                class="action-btn delete-btn"
+                                title="Supprimer"
+                                onclick="deleteProvider('${escapeHTML(provider.id)}')">
+
+                            <i class="bx bx-trash"></i>
+
+                        </button>
+
+                    </div>
+                </td>
+
+            </tr>
+        `;
+
+    }).join("");
+
+}
+
+
+/* =====================================================
+   RECHERCHE ET FILTRE DATE
+===================================================== */
+
+document.getElementById("searchProvider")
+    .addEventListener("input", renderTable);
+
+document.getElementById("filterDate")
+    .addEventListener("change", renderTable);
+
+
+/* =====================================================
+   OUVERTURE DU MODAL
+===================================================== */
+
+function openModal() {
+
+    modal.classList.add("show");
+
+    document.body.style.overflow = "hidden";
+
+    toggleClientRequestField();
+
+}
+
+
+/* =====================================================
+   FERMETURE DU MODAL
+===================================================== */
+
+function closeModal() {
+
+    modal.classList.remove("show");
+
+    document.body.style.overflow = "";
+
+    providerForm.reset();
+
+    document.getElementById("providerId").value = "";
+
+    document.getElementById("modalTitle").innerHTML =
+        '<i class="bx bx-plus-circle"></i> Nouveau prestataire';
+
+    // Restaurer la catégorie active
+    providerStatus.value = currentCategory;
+
+    // Réinitialiser le champ demande client
+    toggleClientRequestField();
+
+}
+
+
+/* =====================================================
+   BOUTON AJOUTER
+===================================================== */
+
+document.getElementById("addProviderBtn")
+    .addEventListener("click", function() {
+
+        closeModal();
+
+        // Date du jour
+        const today = new Date();
+
+        const localDate = [
+            today.getFullYear(),
+            String(today.getMonth() + 1).padStart(2, "0"),
+            String(today.getDate()).padStart(2, "0")
+        ].join("-");
+
+        document.getElementById("providerDate").value = localDate;
+
+        providerStatus.value = currentCategory;
+
+        toggleClientRequestField();
+
+        openModal();
+
+    });
+
+
+/* =====================================================
+   BOUTONS FERMETURE
+===================================================== */
+
+document.getElementById("closeModalBtn")
+    .addEventListener("click", closeModal);
+
+document.getElementById("cancelModalBtn")
+    .addEventListener("click", closeModal);
+
+
+// Fermeture en cliquant en dehors
+modal.addEventListener("click", function(event) {
+
+    if (event.target === modal) {
+        closeModal();
+    }
+
+});
+
+
+/* =====================================================
+   SERVICES SÉLECTIONNÉS
+===================================================== */
+
+function getSelectedServices() {
+
+    return Array.from(
+        document.querySelectorAll('input[name="services"]:checked')
+    ).map(checkbox => checkbox.value);
+
+}
+
+
+/* =====================================================
+   RÉINITIALISER LES SERVICES
+===================================================== */
+
+function resetServices() {
+
+    document.querySelectorAll('input[name="services"]')
+        .forEach(checkbox => {
+
+            checkbox.checked = false;
+
+        });
+
+}
+
+
+/* =====================================================
+   ENREGISTREMENT / MODIFICATION
+===================================================== */
+
+providerForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+
+    // Récupération des données
+    const id = document.getElementById("providerId").value;
+
+    const name = document.getElementById("providerName")
+        .value.trim();
+
+    const date = document.getElementById("providerDate").value;
+
+    const requirement = document
+        .getElementById("providerRequirement")
+        .value.trim();
+
+    const status = providerStatus.value;
+
+    const services = getSelectedServices();
+
+    const clientRequest = clientRequestInput.value.trim();
+
+
+    // Vérifications
+    if (!name) {
+
+        showToast(
+            "Veuillez saisir le nom du prestataire.",
+            "error"
+        );
+
+        return;
+
+    }
+
+
+    if (services.length === 0) {
+
+        showToast(
+            "Veuillez sélectionner au moins un service.",
+            "error"
+        );
+
+        return;
+
+    }
+
+
+    if (!date) {
+
+        showToast(
+            "Veuillez renseigner la date d'insertion.",
+            "error"
+        );
+
+        return;
+
+    }
+
+
+    if (!categories[status]) {
+
+        showToast(
+            "Catégorie invalide.",
+            "error"
+        );
+
+        return;
+
+    }
+
+
+    // Vérification spécifique au référencement
+    if (status === "URGENT" && !clientRequest) {
+
+        showToast(
+            "Veuillez préciser la demande du client.",
+            "error"
+        );
+
+        clientRequestInput.focus();
+
+        return;
+
+    }
+
+
+    // Objet commun
+    const providerData = {
+        name,
+        services,
+        date,
+        requirement,
+        status,
+        clientRequest: status === "URGENT"
+            ? clientRequest
+            : ""
+    };
+
+
+    if (id) {
+
+        /* ==========================================
+           MODIFICATION
+        ========================================== */
+
+        const index = providers.findIndex(p => p.id === id);
+
+        if (index === -1) {
+
+            showToast(
+                "Prestataire introuvable.",
+                "error"
+            );
+
+            return;
+
+        }
+
+        const previousProvider = { ...providers[index] };
+
+        providers[index] = {
+            ...providers[index],
+            ...providerData
+        };
+
+        if (!saveProviders()) {
+
+            providers[index] = previousProvider;
+
+            return;
+
+        }
+
+        showToast(
+            "Prestataire modifié avec succès.",
+            "success"
+        );
+
+
+    } else {
+
+        /* ==========================================
+           INSERTION
+        ========================================== */
+
+        const newProvider = {
+
+            id: generateId(),
+
+            ...providerData,
+
+            createdAt: new Date().toISOString()
+
+        };
+
+        providers.push(newProvider);
+
+        if (!saveProviders()) {
+
+            providers.pop();
+
+            return;
+
+        }
+
+        showToast(
+            "Prestataire ajouté avec succès.",
+            "success"
+        );
+
+    }
+
+
+    // Actualiser la catégorie active
+    currentCategory = status;
+
+    localStorage.setItem(
+        CATEGORY_STORAGE_KEY,
+        currentCategory
+    );
+
+
+    // Actualiser l'affichage
+    document.querySelectorAll(".category-card")
+        .forEach(card => {
+
+            card.classList.toggle(
+                "active",
+                card.dataset.status === currentCategory
+            );
+
+        });
+
+
+    document.getElementById("tableTitle").innerHTML =
+        '<i class="bx bx-list-ul"></i> ' +
+        categories[currentCategory].title;
+
+
+    updateCounters();
+
+    renderTable();
+
+    closeModal();
+
+});
+
+
+/* =====================================================
+   MODIFICATION D'UN PRESTATAIRE
+===================================================== */
+
+function editProvider(id) {
+
+    const provider = providers.find(p => p.id === id);
+
+    if (!provider) {
+
+        showToast(
+            "Prestataire introuvable.",
+            "error"
+        );
+
+        return;
+
+    }
+
+
+    // Réinitialiser le formulaire
+    closeModal();
+
+
+    // Remplir les champs
+    document.getElementById("providerId").value =
+        provider.id;
+
+    document.getElementById("providerName").value =
+        provider.name || "";
+
+    document.getElementById("providerDate").value =
+        provider.date || "";
+
+    document.getElementById("providerRequirement").value =
+        provider.requirement || "";
+
+    providerStatus.value = provider.status;
+
+
+    // Restaurer la demande du client
+    clientRequestInput.value =
+        provider.clientRequest || "";
+
+
+    // Afficher ou masquer le champ
+    toggleClientRequestField();
+
+
+    // Restaurer les services sélectionnés
+    resetServices();
+
+    provider.services.forEach(service => {
+
+        const checkbox = document.querySelector(
+            `input[name="services"][value="${service}"]`
+        );
+
+        if (checkbox) {
+            checkbox.checked = true;
+        }
+
+    });
+
+
+    // Modifier le titre
+    document.getElementById("modalTitle").innerHTML =
+        '<i class="bx bx-edit"></i> Modifier le prestataire';
+
+
+    openModal();
+
+}
+
+
+/* =====================================================
+   SUPPRESSION D'UN PRESTATAIRE
+===================================================== */
+
+function deleteProvider(id) {
+
+    const provider = providers.find(p => p.id === id);
+
+    if (!provider) {
+
+        showToast(
+            "Prestataire introuvable.",
+            "error"
+        );
+
+        return;
+
+    }
+
+
+    const confirmation = confirm(
+
+        "Voulez-vous vraiment supprimer le prestataire « " +
+        provider.name +
+        " » ?\n\nCette action est définitive."
+
+    );
+
+
+    if (!confirmation) return;
+
+
+    const previousProviders = [...providers];
+
+    providers = providers.filter(p => p.id !== id);
+
+
+    if (!saveProviders()) {
+
+        providers = previousProviders;
+
+        return;
+
+    }
+
+
+    updateCounters();
+
+    renderTable();
+
+
+    showToast(
+        "Prestataire supprimé avec succès.",
+        "success"
+    );
+
+}
+
+
+/* =====================================================
+   NOTIFICATIONS TOAST
+===================================================== */
+
+function showToast(message, type = "success") {
+
+    const container = document.getElementById("toastContainer");
+
+    const toast = document.createElement("div");
+
+    toast.className = "toast " + type;
+
+
+    const icon = type === "success"
+        ? "bx-check-circle"
+        : "bx-error-circle";
+
+
+    const iconElement = document.createElement("i");
+
+    iconElement.className = "bx " + icon;
+
+
+    const messageElement = document.createElement("span");
+
+    messageElement.textContent = message;
+
+
+    toast.appendChild(iconElement);
+
+    toast.appendChild(messageElement);
+
+    container.appendChild(toast);
+
+
+    setTimeout(() => {
+
+        toast.style.opacity = "0";
+
+        toast.style.transform = "translateX(20px)";
+
+
+        setTimeout(() => {
+
+            toast.remove();
+
+        }, 300);
+
+    }, 3000);
+
+}
+
+
+/* =====================================================
+   INITIALISATION DE LA PAGE
+===================================================== */
+
+function initializePage() {
+
+    // Restaurer la dernière catégorie consultée
+    changeCategory(currentCategory);
+
+    // Actualiser les compteurs
+    updateCounters();
+
+    // Restaurer l'affichage du champ demande client
+    toggleClientRequestField();
+
+    // Actualiser l'année du footer
+    const footerYear = document.getElementById("footerYear");
+
+    if (footerYear) {
+        footerYear.textContent = new Date().getFullYear();
+    }
+
+}
+
+initializePage();
+
+</script>
+
+ <style>
+        /* ==============================
+           CONTENU PRINCIPAL
+        ============================== */
+
+        .client-page {
+            padding: 25px;
+            min-height: 100vh;
+            /* background: #f5f8fc; */
+        }
+
+        .client-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .client-heading h1 {
+            font-size: 23px;
+            color: #07538a;
+            margin: 0 0 7px;
+        }
+
+        .client-heading p {
+            color: #7b8794;
+            font-size: 13px;
+            margin: 0;
+        }
+
+        /* ==============================
+           CARTES DES CATÉGORIES
+        ============================== */
+
+        .category-cards {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .category-card {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            border: 1px solid #e6edf4;
+            border-radius: 14px;
+            background: white;
+            cursor: pointer;
+            text-align: left;
+            transition: .25s ease;
+            box-shadow: 0 3px 12px rgba(0, 50, 90, .04);
+        }
+
+        .category-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 70, 120, .09);
+        }
+
+        .category-card.active {
+            border: 2px solid #0879bd;
+            background: #f0f8ff;
+        }
+
+        .cat-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .category-card.tp .cat-icon {
+            color: #0879bd;
+            background: #e5f3fc;
+        }
+
+        .category-card.rd .cat-icon {
+            color: #12a879;
+            background: #e5f8f1;
+        }
+
+        .category-card.urgent .cat-icon {
+            color: #e59b24;
+            background: #fff5e3;
+        }
+
+        .cat-copy {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            min-width: 0;
+        }
+
+        .cat-copy small {
+            font-size: 10px;
+            color: #82909d;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .cat-copy strong {
+            font-size: 17px;
+            color: #263746;
+        }
+
+        .cat-count {
+            margin-left: auto;
+            min-width: 32px;
+            height: 32px;
+            padding: 0 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #edf3f8;
+            color: #07538a;
+            border-radius: 9px;
+            font-weight: 700;
+            font-size: 13px;
+        }
+
+        /* ==============================
+           TABLEAU ET BARRE D'OUTILS
+        ============================== */
+
+        .content-card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 22px;
+            border: 1px solid #e9eef4;
+            box-shadow: 0 3px 12px rgba(0, 50, 90, .04);
+        }
+
+        .table-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .table-toolbar h2 {
+            font-size: 17px;
+            color: #07538a;
+            margin: 0;
+        }
+
+        .toolbar-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .search-box {
+            position: relative;
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #82909d;
+            font-size: 18px;
+        }
+
+        .search-box input,
+        .date-filter {
+            height: 40px;
+            border: 1px solid #dce5ed;
+            border-radius: 8px;
+            padding: 0 12px;
+            outline: none;
+            font-size: 13px;
+            color: #34495e;
+            background: #fff;
+        }
+
+        .search-box input {
+            padding-left: 37px;
+            width: 220px;
+        }
+
+        .search-box input:focus,
+        .date-filter:focus {
+            border-color: #0879bd;
+            box-shadow: 0 0 0 3px rgba(8, 121, 189, .09);
+        }
+
+        .btn-primary {
+            height: 40px;
+            border: none;
+            border-radius: 8px;
+            padding: 0 16px;
+            background: linear-gradient(135deg, #0879bd, #07538a);
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            transition: .2s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(8, 121, 189, .2);
+        }
+
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .provider-table {
+            width: 100%;
+            min-width: 850px;
+            border-collapse: collapse;
+        }
+
+        .provider-table thead {
+            background: #f2f7fb;
+        }
+
+        .provider-table th {
+            color: #637789;
+            font-size: 11px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: .4px;
+            padding: 15px 13px;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .provider-table td {
+            padding: 15px 13px;
+            border-bottom: 1px solid #edf1f5;
+            color: #405366;
+            font-size: 13px;
+            vertical-align: middle;
+        }
+
+        .provider-table tbody tr:hover {
+            background: #f8fbfe;
+        }
+
+        .provider-name {
+            font-weight: 700;
+            color: #07538a;
+        }
+
+        .service-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            max-width: 280px;
+        }
+
+        .service-tag {
+            padding: 5px 8px;
+            border-radius: 6px;
+            background: #edf6fc;
+            color: #0879bd;
+            font-size: 10px;
+            font-weight: 600;
+        }
+
+        .service-tag.centre {
+            background: #e5f8f1;
+            color: #0b966b;
+        }
+
+        .requirement-text {
+            display: inline-block;
+            max-width: 200px;
+            overflow-wrap: anywhere;
+            color: #657687;
+        }
+
+        .empty-requirement {
+            color: #aab5bf;
+            font-style: italic;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 7px;
+        }
+
+        .action-btn {
+            width: 32px;
+            height: 32px;
+            border: none;
+            border-radius: 7px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            font-size: 17px;
+            transition: .2s;
+        }
+
+        .edit-btn {
+            color: #0879bd;
+            background: #e8f4fc;
+        }
+
+        .delete-btn {
+            color: #e34d59;
+            background: #fff0f0;
+        }
+
+        .action-btn:hover {
+            transform: scale(1.08);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 45px 15px !important;
+            color: #9aa8b5 !important;
+        }
+
+        .empty-state i {
+            display: block;
+            font-size: 38px;
+            margin-bottom: 10px;
+            color: #b9c9d6;
+        }
+
+        /* ==============================
+           MODAL
+        ============================== */
+
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(12, 31, 48, .55);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            overflow-y: auto;
+            backdrop-filter: blur(3px);
+        }
+
+        .modal-overlay.show {
+            display: flex;
+        }
+
+        .provider-modal {
+            width: 100%;
+            max-width: 570px;
+            max-height: 90vh;
+            overflow-y: auto;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, .2);
+            animation: modalAppear .25s ease;
+        }
+
+        @keyframes modalAppear {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            padding: 20px 23px;
+            border-bottom: 1px solid #edf1f5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-header h3 {
+            margin: 0;
+            font-size: 17px;
+            color: #07538a;
+        }
+
+        .modal-close {
+            width: 32px;
+            height: 32px;
+            border: none;
+            border-radius: 8px;
+            background: #f1f4f7;
+            color: #657687;
+            cursor: pointer;
+            font-size: 19px;
+        }
+
+        .modal-body {
+            padding: 23px;
+        }
+
+        .form-group {
+            margin-bottom: 19px;
+        }
+
+        .form-group label,
+        .form-label {
+            display: block;
+            color: #43586a;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .required {
+            color: #e34d59;
+        }
+
+        .form-control {
+            width: 100%;
+            height: 43px;
+            border: 1px solid #dce5ed;
+            border-radius: 8px;
+            padding: 0 12px;
+            outline: none;
+            color: #34495e;
+            font-size: 13px;
+            background: #fff;
+            box-sizing: border-box;
+        }
+
+        textarea.form-control {
+            height: 90px;
+            padding: 12px;
+            resize: vertical;
+        }
+
+        .form-control:focus {
+            border-color: #0879bd;
+            box-shadow: 0 0 0 3px rgba(8, 121, 189, .08);
+        }
+
+        /* ==============================
+           SERVICES CHECKBOXES
+        ============================== */
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .service-option {
+            position: relative;
+        }
+
+        .service-option input {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .service-option label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            min-height: 42px;
+            padding: 8px;
+            border: 1px solid #dce5ed;
+            border-radius: 8px;
+            cursor: pointer;
+            color: #607487;
+            background: #fff;
+            font-size: 12px;
+            font-weight: 600;
+            transition: .2s;
+            margin: 0;
+        }
+
+        .service-option label i {
+            font-size: 17px;
+        }
+
+        .service-option input:checked + label {
+            border-color: #0879bd;
+            color: #0879bd;
+            background: #edf7fd;
+        }
+
+        .service-option input:focus-visible + label {
+            outline: 2px solid #0879bd;
+            outline-offset: 2px;
+        }
+
+        .service-help {
+            font-size: 11px;
+            color: #8999a8;
+            margin-top: 9px;
+        }
+
+        .modal-footer {
+            padding: 16px 23px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            border-top: 1px solid #edf1f5;
+        }
+
+        .btn-secondary {
+            height: 40px;
+            padding: 0 17px;
+            border: 1px solid #dce5ed;
+            background: #fff;
+            color: #607487;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* ==============================
+           TOAST
+        ============================== */
+
+        .toast-container {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 10001;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .toast {
+            min-width: 260px;
+            max-width: 360px;
+            padding: 14px 17px;
+            border-radius: 9px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            box-shadow: 0 7px 20px rgba(0, 0, 0, .15);
+            animation: toastIn .3s ease;
+        }
+
+        .toast.success {
+            background: #12a879;
+        }
+
+        .toast.error {
+            background: #e34d59;
+        }
+
+        .toast i {
+            font-size: 20px;
+        }
+
+        @keyframes toastIn {
+            from {
+                opacity: 0;
+                transform: translateX(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* ==============================
+           RESPONSIVE
+        ============================== */
+
+        @media(max-width: 900px) {
+            .category-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(max-width: 600px) {
+            .client-page {
+                padding: 14px;
+            }
+
+            .content-card {
+                padding: 15px;
+            }
+
+            .table-toolbar {
+                align-items: stretch;
+            }
+
+            .toolbar-actions {
+                width: 100%;
+            }
+
+            .search-box,
+            .search-box input {
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .date-filter {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .btn-primary {
+                justify-content: center;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .toast-container {
+                left: 12px;
+                right: 12px;
+                top: 12px;
+            }
+
+            .toast {
+                min-width: 0;
+                max-width: none;
+            }
+        }
+    </style>
+   
+		<!-- MAIN -->
+	</section>
+    
+	<!-- CONTENT -->
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../../Include/script.js"></script>
+</html>

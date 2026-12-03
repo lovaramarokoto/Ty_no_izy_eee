@@ -1,0 +1,780 @@
+/* ==========================================
+   FORMULAIRE FACTURES - DESIGN MCI CARE
+========================================== */
+
+#invoiceForm {
+    width: 100%;
+}
+
+/* Grille du formulaire */
+#invoiceForm .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px 20px;
+    padding: 5px 2px 12px;
+}
+
+/* Champs */
+#invoiceForm .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    position: relative;
+}
+
+/* Champs pleine largeur */
+#invoiceForm .form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Labels */
+#invoiceForm .form-group label {
+    color: #344b63;
+    font-size: 12px;
+    font-weight: 750;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Champs de saisie */
+#invoiceForm .form-group input,
+#invoiceForm .form-group select,
+#invoiceForm .form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 11px 13px;
+
+    color: #183451;
+    background: #f9fbfe;
+
+    border: 1px solid #dce6f0;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+    transition: all .25s ease;
+}
+
+/* Placeholder */
+#invoiceForm .form-group input::placeholder,
+#invoiceForm .form-group textarea::placeholder {
+    color: #a3afbd;
+    font-size: 12px;
+}
+
+/* Survol */
+#invoiceForm .form-group input:hover,
+#invoiceForm .form-group select:hover,
+#invoiceForm .form-group textarea:hover {
+    border-color: #b5d4eb;
+    background: #ffffff;
+}
+
+/* Focus */
+#invoiceForm .form-group input:focus,
+#invoiceForm .form-group select:focus,
+#invoiceForm .form-group textarea:focus {
+    background: #ffffff;
+    border-color: #0879bd;
+    box-shadow: 0 0 0 3px rgba(8, 121, 189, .10);
+}
+
+/* Champs désactivés */
+#invoiceForm .form-group input:disabled,
+#invoiceForm .form-group select:disabled,
+#invoiceForm .form-group textarea:disabled {
+    background: #eef3f8;
+    color: #8796a8;
+    border-color: #e1e8ef;
+    cursor: not-allowed;
+}
+
+/* Zone observation */
+#invoiceForm .form-group textarea {
+    min-height: 95px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* Focus textarea */
+#invoiceForm .form-group textarea:focus {
+    min-height: 105px;
+}
+
+/* Champs obligatoires */
+#invoiceForm .form-group label[for]::after {
+    content: "";
+}
+
+/* Séparation visuelle des formulaires */
+#standardFields,
+#rdFields {
+    animation: formAppear .3s ease;
+}
+
+@keyframes formAppear {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Conteneur RD */
+#rdFields {
+    padding: 18px;
+    background: linear-gradient(145deg, #f5fbff, #ffffff);
+    border: 1px solid #e0edf7;
+    border-radius: 14px;
+}
+
+/* Conteneur TP et URGENT */
+#standardFields {
+    padding: 8px 2px;
+}
+
+/* Résumé du dossier */
+#fixedSummary {
+    padding: 13px;
+    background: #f2f8fd;
+    border: 1px solid #dcebf7;
+    border-radius: 12px;
+}
+
+/* Barre supérieure du formulaire */
+.wizard-top {
+    border: 1px solid #e0edf7;
+    background: linear-gradient(110deg, #f0f8ff, #ffffff);
+}
+
+/* Compteur */
+.step-counter strong {
+    color: #0879bd;
+}
+
+/* Boutons du formulaire */
+#entryModal .modal-foot {
+    background: #fbfdff;
+    position: sticky;
+    bottom: 0;
+    z-index: 3;
+}
+
+/* Responsive */
+@media(max-width: 650px) {
+    #invoiceForm .form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    #invoiceForm .form-group.full-width {
+        grid-column: auto;
+    }
+
+    #rdFields {
+        padding: 13px;
+    }
+
+    #entryModal .modal-body {
+        padding: 16px;
+    }
+}
+
+
+/* =================================
+   BARRE DE RECHERCHE DU MODAL
+================================= */
+
+.details-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.search-modification {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    width: 100%;
+    max-width: 390px;
+    min-height: 43px;
+    padding: 0 13px;
+
+    box-sizing: border-box;
+    background: #f7faff;
+    border: 1px solid #dce7f2;
+    border-radius: 10px;
+
+    transition: all .25s ease;
+}
+
+.search-modification:hover {
+    border-color: #b6d6ef;
+    background: #ffffff;
+}
+
+.search-modification:focus-within {
+    background: #ffffff;
+    border-color: #0879bd;
+    box-shadow: 0 0 0 3px #0879bd15;
+}
+
+.search-modification i {
+    flex-shrink: 0;
+    color: #0879bd;
+    font-size: 20px;
+}
+
+.search-modification input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #183451;
+    font-size: 13px;
+}
+
+.search-modification input::placeholder {
+    color: #9aa9ba;
+}
+
+.search-label {
+    flex-shrink: 0;
+    padding: 5px 8px;
+    border-radius: 6px;
+    background: #e5f2fc;
+    color: #0879bd;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+@media(max-width: 650px) {
+    .details-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search-modification {
+        max-width: 100%;
+    }
+
+    .details-toolbar .btn {
+        width: 100%;
+    }
+}
+
+
+ /* ==========================================
+   SUPERPOSITION DES MODALES
+========================================== */
+
+/* Modal de détails : niveau inférieur */
+#detailsModal {
+   
+    z-index: 100000;
+}
+
+/* Modal de modification : niveau supérieur */
+#entryModal {
+    z-index: 100010;
+}
+
+/* Modal de suivi médical : niveau supérieur */
+#medicalModal {
+    z-index: 100020;
+}
+    .workflow-actions {
+    display:flex;
+    flex-wrap:wrap;
+    gap:5px;
+}
+
+.workflow-status {
+    display:inline-flex;
+    padding:5px 9px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:800;
+    white-space:nowrap;
+}
+
+.workflow-pending {background:#fff6df;color:#9a6700}
+.workflow-treatment {background:#e8f4fc;color:#0879bd}
+.workflow-dic {background:#fff0f0;color:#c62828}
+.workflow-excluded {background:#f1f5f9;color:#64748b}
+.workflow-validated {background:#e5f7ef;color:#087d52}
+.workflow-transmitted {background:#e8eaff;color:#5145a5}
+
+#medicalModal .field textarea {
+    min-height:85px;
+}
+
+#medicalModal .field select {
+    min-height:43px;
+}
+
+
+/* ==========================================
+   FILTRES EXCEL - TABLEAU DÉTAILLÉ
+========================================== */
+
+#detailsBodyTable thead th {
+    position: relative;
+    white-space: nowrap;
+}
+
+.excel-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    margin-left: 6px;
+    border: 1px solid #dce5ef;
+    border-radius: 6px;
+    background: #fff;
+    color: #64748b;
+    cursor: pointer;
+    vertical-align: middle;
+    transition: .2s;
+}
+
+.excel-filter-btn:hover,
+.excel-filter-btn.active {
+    color: #0879bd;
+    background: #e8f4fc;
+    border-color: #0879bd;
+}
+
+.excel-filter-btn i {
+    font-size: 15px;
+}
+
+.excel-filter-btn.filtered {
+    color: white;
+    background: #0879bd;
+    border-color: #0879bd;
+}
+
+/* Menu déroulant */
+
+.excel-filter-menu {
+    position: fixed;
+    z-index: 120000;
+    width: 270px;
+    max-height: 420px;
+    display: none;
+    flex-direction: column;
+    background: white;
+    border: 1px solid #dce5ef;
+    border-radius: 11px;
+    box-shadow: 0 12px 35px #10233825;
+    overflow: hidden;
+}
+
+.excel-filter-menu.show {
+    display: flex;
+}
+
+.excel-filter-header {
+    padding: 12px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.excel-filter-header strong {
+    display: block;
+    color: #183451;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.excel-filter-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 11px;
+    border: 1px solid #dce5ef;
+    border-radius: 7px;
+    outline: none;
+    font-size: 12px;
+}
+
+.excel-filter-search:focus {
+    border-color: #0879bd;
+    box-shadow: 0 0 0 3px #0879bd12;
+}
+
+.excel-filter-sort {
+    display: flex;
+    gap: 7px;
+    padding: 10px 12px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.excel-filter-sort button {
+    flex: 1;
+    padding: 8px 5px;
+    border: 1px solid #dce5ef;
+    border-radius: 7px;
+    background: #f8fafc;
+    color: #526579;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.excel-filter-sort button:hover {
+    background: #e8f4fc;
+    color: #0879bd;
+}
+
+.excel-filter-options {
+    padding: 8px 12px;
+    overflow-y: auto;
+    max-height: 190px;
+}
+
+.excel-filter-option {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 3px;
+    color: #334155;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.excel-filter-option:hover {
+    background: #f5f9fd;
+}
+
+.excel-filter-option input {
+    accent-color: #0879bd;
+    cursor: pointer;
+}
+
+.excel-filter-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 12px;
+    border-top: 1px solid #edf1f5;
+    background: #fbfdff;
+}
+
+.excel-filter-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.excel-filter-clear {
+    color: #64748b;
+    background: #f1f5f9;
+}
+
+.excel-filter-apply {
+    color: white;
+    background: #0879bd;
+}
+
+.excel-filter-apply:hover {
+    background: #07538a;
+}
+
+.excel-filter-empty {
+    padding: 15px 5px;
+    color: #94a3b8;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ==========================================
+   MODAL DETAILS - AFFICHAGE PLEIN ÉCRAN
+   Hauteur automatique sans scroll général
+========================================== */
+
+#detailsModal {
+    padding: 0;
+    align-items: stretch;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Conteneur principal */
+#detailsModal .modal.wide {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+    margin: 0;
+    border-radius: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+/* En-tête toujours visible */
+#detailsModal .modal-head {
+    flex: 0 0 auto;
+    min-height: 65px;
+    box-sizing: border-box;
+}
+
+/* Corps : prend automatiquement l'espace restant */
+#detailsModal .modal-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 15px 22px;
+}
+
+/* Informations du dossier */
+#detailsModal .details-meta {
+    flex: 0 0 auto;
+    margin-bottom: 12px;
+}
+
+/* Barre de recherche et insertion */
+#detailsModal .details-toolbar {
+    flex: 0 0 auto;
+    margin-bottom: 12px;
+}
+
+/* Zone du tableau */
+#detailsModal .table-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    overflow: auto;
+    border: 1px solid #e5ebf2;
+    border-radius: 10px;
+}
+
+/* Tableau */
+#detailsModal #detailsBodyTable {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* En-tête du tableau fixe */
+#detailsModal #detailsBodyTable thead {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #f6f9fc;
+}
+
+/* Pied du modal toujours visible */
+#detailsModal .modal-foot {
+    flex: 0 0 auto;
+    min-height: 65px;
+    box-sizing: border-box;
+    background: white;
+}
+
+/* Responsive */
+@media(max-width: 650px) {
+    #detailsModal .modal-body {
+        padding: 12px;
+    }
+
+    #detailsModal .modal-head,
+    #detailsModal .modal-foot {
+        padding: 12px;
+    }
+}
+
+
+    /* CONTENEUR DU DROPDOWN */
+.user-options-container {
+    position: relative;
+    display: inline-block;
+}
+
+.options-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 45px;
+    width: 245px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    padding: 8px;
+    z-index: 1000;
+}
+
+.options-dropdown.active {
+    display: block;
+}
+
+.options-dropdown button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #333;
+    text-align: left;
+}
+
+.options-dropdown button:hover {
+    background: #f0f6fa;
+    color: #0879bd;
+}
+
+.options-dropdown button i {
+    font-size: 18px;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background: #eee;
+    margin: 5px 0;
+}
+
+.options-dropdown .logout-option {
+    color: #e53935;
+}
+
+.options-dropdown .logout-option:hover {
+    background: #fff0f0;
+    color: #d32f2f;
+}
+
+.options-dropdown form {
+    margin: 0;
+}
+
+/* MODALES */
+.account-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.account-modal.active {
+    display: flex;
+}
+
+.account-modal-content {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+    animation: modalAppear 0.2s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-close {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    border: none;
+    background: none;
+    font-size: 27px;
+    cursor: pointer;
+    color: #777;
+}
+
+.modal-icon {
+    width: 50px;
+    height: 50px;
+    background: #e8f5fc;
+    color: #0879bd;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.account-modal-content h3 {
+    margin-bottom: 20px;
+    color: #07538a;
+}
+
+.account-modal-content label {
+    display: block;
+    margin: 12px 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.account-modal-content input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.account-modal-content input:focus {
+    border-color: #0879bd;
+}
+
+.account-submit {
+    width: 100%;
+    margin-top: 22px;
+    padding: 12px;
+    background: #0879bd;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.account-submit:hover {
+    background: #07538a;
+}
